@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Door Locks &amp; Architectural Hardware Catalogue | Deep Jagat</title>
+  <meta name="description" content="Browse the complete Deep Jagat product catalogue. Premium stainless steel door kits, aldrops, pull handles, cabinet handles, hooks, and accessories." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- =============================================
+     STICKY NAVIGATION
+     ============================================= -->
+<nav class="site-nav" aria-label="Main navigation">
+  <div class="site-nav__inner">
+    <a href="index (3).html" class="site-nav__logo">
+      Deep Jagat
+      <span class="site-nav__logo-est">Since 2010</span>
+    </a>
+    <div class="site-nav__links">
+      <a href="index (3).html#products">Products</a>
+      <a href="catalogue.html" class="active">Catalogue</a>
+      <a href="index (3).html#excellence">Excellence</a>
+      <a href="index (3).html#contact">Contact</a>
+      <a href="https://wa.me/916396472605" class="site-nav__mobile-cta" target="_blank" rel="noopener">
+        <span class="material-symbols-outlined" style="font-size:16px;">chat</span>
+        WhatsApp
+      </a>
+    </div>
+    <a href="https://wa.me/916396472605" class="site-nav__cta" target="_blank" rel="noopener">
+      <span class="material-symbols-outlined" style="font-size:16px;">chat</span>
+      WhatsApp
+    </a>
+    <button class="site-nav__toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="material-symbols-outlined">menu</span>
+    </button>
+  </div>
+</nav>
+
+<div class="page-body">
+
+  <!-- HERO -->
+  <section class="cat-hero">
+    <h1 class="cat-hero__title">Product Catalogue</h1>
+    <p class="cat-hero__sub" style="margin-bottom: 24px;">Explore our complete 2025-26 collection of premium locks, handles, and architectural hardware.</p>
+    <a href="catalogue.pdf" download class="btn btn-download-large">
+      📄 Download Catalogue
+    </a>
+  </section>
+
+  <!-- SEARCH BAR -->
+  <div class="cat-search" id="cat-search">
+    <div class="cat-search__inner">
+      <span class="material-symbols-outlined cat-search__icon">search</span>
+      <input type="text" class="cat-search__input" id="search-input" placeholder="Search products..." autocomplete="off" />
+      <button class="cat-search__clear" id="search-clear" aria-label="Clear search">
+        <span class="material-symbols-outlined" style="font-size:18px;">close</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- CATEGORY FILTER PILLS -->
+  <div class="cat-filters" id="cat-filters" role="tablist" aria-label="Filter by category"></div>
+
+  <!-- RESULTS BAR -->
+  <div class="cat-results-bar" id="results-bar">
+    <span class="cat-results-bar__text" id="results-text"></span>
+    <button class="mobile-filter-btn" id="mobile-filter-btn">
+      <span class="material-symbols-outlined" style="font-size:18px;">tune</span>
+      Filters
+    </button>
+  </div>
+
+  <!-- PRODUCT CONTENT LAYOUT -->
+  <div class="container" style="margin-top: var(--sp-stack-md); margin-bottom: var(--sp-stack-lg);">
+    <div class="catalogue-layout">
+      <!-- SIDEBAR FILTERS -->
+      <aside class="filter-sidebar" id="filter-sidebar">
+        <div class="filter-sidebar__header">
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <span class="material-symbols-outlined" style="font-size: 20px; color: var(--color-primary);">tune</span>
+            <span class="filter-sidebar__title-text">Filters</span>
+          </div>
+          <button class="filter-sidebar__clear-all" id="filter-clear-all">Clear All</button>
+          <button class="filter-sidebar__close" id="filter-close" aria-label="Close filters">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </div>
+        <!-- Material Filter -->
+        <div class="filter-group">
+          <div class="filter-group__title">Material</div>
+          <div class="filter-options" id="filter-materials">
+            <label class="filter-option"><input type="checkbox" name="material" value="Stainless Steel" /> Stainless Steel</label>
+            <label class="filter-option"><input type="checkbox" name="material" value="Aluminium" /> Aluminium</label>
+            <label class="filter-option"><input type="checkbox" name="material" value="Brass" /> Brass</label>
+          </div>
+        </div>
+        <!-- Finish Filter -->
+        <div class="filter-group">
+          <div class="filter-group__title">Finish</div>
+          <div class="filter-options" id="filter-finishes">
+            <!-- Filled dynamically in JS -->
+          </div>
+        </div>
+        <!-- Size Filter -->
+        <div class="filter-group">
+          <div class="filter-group__title">Size</div>
+          <div class="filter-options" id="filter-sizes">
+            <!-- Filled dynamically in JS -->
+          </div>
+        </div>
+        <!-- Price Range Filter -->
+        <div class="filter-group">
+          <div class="filter-group__title">Price Range</div>
+          <div class="filter-options" id="filter-prices">
+            <label class="filter-option"><input type="checkbox" name="price" value="under-500" /> Under ₹500</label>
+            <label class="filter-option"><input type="checkbox" name="price" value="500-1000" /> ₹500 - ₹1,000</label>
+            <label class="filter-option"><input type="checkbox" name="price" value="1000-2000" /> ₹1,000 - ₹2,000</label>
+            <label class="filter-option"><input type="checkbox" name="price" value="above-2000" /> Above ₹2,000</label>
+          </div>
+        </div>
+      </aside>
+
+      <!-- PRODUCT CONTENT AREA -->
+      <div id="product-container-wrap" style="width: 100%;">
+        <!-- LOADING SKELETON -->
+        <div class="skel-grid" id="skeleton" style="margin: 0 auto; padding: 0; width: 100%;">
+          <div class="skel-card"><div class="skel-img"></div><div class="skel-body"><div class="skel-line skel-line--short"></div><div class="skel-line skel-line--long"></div><div class="skel-line skel-line--med"></div></div></div>
+          <div class="skel-card"><div class="skel-img"></div><div class="skel-body"><div class="skel-line skel-line--short"></div><div class="skel-line skel-line--long"></div><div class="skel-line skel-line--med"></div></div></div>
+          <div class="skel-card"><div class="skel-img"></div><div class="skel-body"><div class="skel-line skel-line--short"></div><div class="skel-line skel-line--long"></div><div class="skel-line skel-line--med"></div></div></div>
+          <div class="skel-card"><div class="skel-img"></div><div class="skel-body"><div class="skel-line skel-line--short"></div><div class="skel-line skel-line--long"></div><div class="skel-line skel-line--med"></div></div></div>
+        </div>
+
+        <!-- PRODUCT SECTIONS (dynamically filled) -->
+        <div id="product-container"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EMPTY STATE -->
+  <div class="cat-empty" id="empty-state">
+    <div class="cat-empty__icon"><span class="material-symbols-outlined" style="font-size:64px;">search_off</span></div>
+    <h3 class="cat-empty__title">No Products Found</h3>
+    <p class="cat-empty__text">Try a different search term or clear the filters.</p>
+    <button class="cat-empty__reset" id="empty-reset">Show All Products</button>
+  </div>
+
+  <!-- CTA -->
+  <div class="cat-cta">
+    <div class="cat-cta__inner">
+      <h2 class="cat-cta__title">Ready to Order?</h2>
+      <p class="cat-cta__text">Contact us via WhatsApp for bulk orders, custom solutions, and dealer inquiries.</p>
+      <a href="https://wa.me/916396472605" target="_blank" rel="noopener" class="cat-cta__btn">
+        <span class="material-symbols-outlined" style="font-size:20px;">chat</span>
+        Contact via WhatsApp
+      </a>
+    </div>
+  </div>
+
+</div><!-- .page-body -->
+
+<!-- FOOTER -->
+<footer class="site-footer" id="contact">
+  <div class="site-footer__inner">
+    <div>
+      <div class="site-footer__brand">
+        Deep Jagat
+        <span class="site-footer__brand-est">Since 2010</span>
+      </div>
+      <p class="site-footer__tagline">Providing high-security lock solutions and architectural hardware to India since 2010. Precision engineering for safer spaces.</p>
+      <p class="site-footer__gstin">GSTIN: 09BKEPJ1728F1ZB</p>
+      <a href="catalogue.pdf" download class="btn btn-footer-download">
+        📄 Download Catalogue
+      </a>
+    </div>
+    <div class="site-footer__links-area">
+      <div class="site-footer__links-group">
+        <p class="site-footer__links-group-title">Quick Links</p>
+        <a href="index (3).html">Home</a>
+        <a href="catalogue.html">Catalogue</a>
+        <a href="index (3).html#excellence">Excellence</a>
+      </div>
+      <div class="site-footer__links-group">
+        <p class="site-footer__links-group-title">Contact Info</p>
+        <a href="https://maps.google.com/?q=330,+Gali+No-5,+Avtar+Nagar+Colony,+Aligarh,+Uttar+Pradesh+202001" target="_blank" rel="noopener">330, Gali No-5, Avtar Nagar Colony, Aligarh, UP, 202001</a>
+        <a href="mailto:jagatbestindustries962@gmail.com">jagatbestindustries962@gmail.com</a>
+      </div>
+    </div>
+  </div>
+  <div class="site-footer__bottom">
+    <p class="site-footer__copy">&copy; 2025 Deep Jagat Locks &amp; Accessories. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- =============================================
+     PRODUCT DETAIL MODAL
+     ============================================= -->
+<div class="modal-overlay" id="product-modal">
+  <div class="modal-content" id="modal-inner">
+    <button class="modal-close" id="modal-close" aria-label="Close modal">
+      <span class="material-symbols-outlined" style="font-size:20px;">close</span>
+    </button>
+    <div class="modal-img" id="modal-img"></div>
+    <div class="modal-details" id="modal-details"></div>
+  </div>
+</div>
+
+<!-- =============================================
+     DYNAMIC CATALOGUE SCRIPT
+     ============================================= -->
+<script>
+(function () {
+  'use strict';
+
+  /* ------- CONSTANTS ------- */
+  const WA_NUMBER = '916396472605';
+  const CATEGORY_ICONS = {
+    'Stainless Steel Door Kit': '🚪',
+    'Stainless Steel Aldrops': '🔒',
+    'Stainless Steel Pull Handles': '🔧',
+    'Stainless Steel Cabinet Handles': '🗄️',
+    'Stainless Steel & Aluminium Hooks': '🪝',
+    'Stainless Steel Accessories': '⚙️'
+  };
+
+  /* ------- DOM REFS ------- */
+  const searchInput = document.getElementById('search-input');
+  const searchClear = document.getElementById('search-clear');
+  const filtersWrap = document.getElementById('cat-filters');
+  const resultsText = document.getElementById('results-text');
+  const container = document.getElementById('product-container');
+  const skeleton = document.getElementById('skeleton');
+  const emptyState = document.getElementById('empty-state');
+  const emptyReset = document.getElementById('empty-reset');
+  const modalOverlay = document.getElementById('product-modal');
+  const modalImg = document.getElementById('modal-img');
+  const modalDetails = document.getElementById('modal-details');
+  const modalClose = document.getElementById('modal-close');
+
+  let allProducts = [];
+  let categories = [];
+  let activeCategory = 'all';
+  let searchQuery = '';
+
+  // Advanced filters state
+  let selectedMaterials = [];
+  let selectedFinishes = [];
+  let selectedSizes = [];
+  let selectedPrices = [];
+
+  /* ------- FETCH DATA ------- */
+  fetch('products.json')
+    .then(r => r.json())
+    .then(data => {
+      allProducts = data.products || [];
+      
+      // Assign deterministic mock prices to products for filtering
+      allProducts.forEach((p, idx) => {
+        let price = 250;
+        if (p.category.includes('Door Kit')) {
+          price = 1200 + (idx % 8) * 200;
+        } else if (p.category.includes('Aldrops')) {
+          price = 450 + (idx % 6) * 100;
+        } else if (p.category.includes('Pull Handles')) {
+          price = 600 + (idx % 5) * 150;
+        } else if (p.category.includes('Cabinet Handles')) {
+          price = 150 + (idx % 4) * 50;
+        } else if (p.category.includes('Hooks')) {
+          price = 80 + (idx % 5) * 30;
+        } else {
+          price = 300 + (idx % 10) * 50;
+        }
+        p.price = price;
+      });
+
+      categories = [...new Set(allProducts.map(p => p.category))];
+      skeleton.style.display = 'none';
+      buildFilters();
+      buildAdvancedFilters();
+      renderProducts();
+    })
+    .catch(() => {
+      skeleton.innerHTML = '<p style="grid-column:1/-1;text-align:center;padding:48px;color:var(--color-on-surface-variant);">Failed to load products. Please refresh the page.</p>';
+    });
+
+  /* ------- BUILD FILTER PILLS ------- */
+  function buildFilters() {
+    const counts = {};
+    allProducts.forEach(p => { counts[p.category] = (counts[p.category] || 0) + 1; });
+
+    let html = `<button class="cat-filter-pill active" data-cat="all">All Products<span class="cat-filter-pill__count">${allProducts.length}</span></button>`;
+    categories.forEach(cat => {
+      html += `<button class="cat-filter-pill" data-cat="${cat}">${cat.replace('Stainless Steel ', '').replace('& Aluminium ', '& Alu. ')}<span class="cat-filter-pill__count">${counts[cat]}</span></button>`;
+    });
+    filtersWrap.innerHTML = html;
+
+    filtersWrap.querySelectorAll('.cat-filter-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeCategory = btn.dataset.cat;
+        filtersWrap.querySelectorAll('.cat-filter-pill').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        renderProducts();
+      });
+    });
+  }
+
+  /* ------- BUILD ADVANCED FILTERS (Sidebar) ------- */
+  function buildAdvancedFilters() {
+    // 1. Finishes
+    const allFinishes = [];
+    allProducts.forEach(p => {
+      if (p.finish_options) allFinishes.push(...p.finish_options);
+    });
+    const uniqueFinishes = [...new Set(allFinishes)].sort();
+    
+    const finishesWrap = document.getElementById('filter-finishes');
+    if (finishesWrap) {
+      finishesWrap.innerHTML = uniqueFinishes.map(f => `
+        <label class="filter-option">
+          <input type="checkbox" name="finish" value="${f}" />
+          ${f}
+        </label>
+      `).join('');
+    }
+
+    // 2. Sizes
+    const allSizes = [];
+    allProducts.forEach(p => {
+      if (p.sizes) allSizes.push(...p.sizes);
+    });
+    const uniqueSizes = [...new Set(allSizes)].sort((a, b) => parseFloat(a) - parseFloat(b));
+    
+    const sizesWrap = document.getElementById('filter-sizes');
+    if (sizesWrap) {
+      sizesWrap.innerHTML = uniqueSizes.map(s => `
+        <label class="filter-option">
+          <input type="checkbox" name="size" value="${s}" />
+          ${s}
+        </label>
+      `).join('');
+    }
+
+    // 3. Attach change listener to all checkboxes in sidebar
+    document.querySelectorAll('#filter-sidebar input[type="checkbox"]').forEach(cb => {
+      cb.addEventListener('change', () => {
+        updateFilterState();
+        renderProducts();
+      });
+    });
+  }
+
+  function updateFilterState() {
+    selectedMaterials = Array.from(document.querySelectorAll('input[name="material"]:checked')).map(cb => cb.value);
+    selectedFinishes = Array.from(document.querySelectorAll('input[name="finish"]:checked')).map(cb => cb.value);
+    selectedSizes = Array.from(document.querySelectorAll('input[name="size"]:checked')).map(cb => cb.value);
+    selectedPrices = Array.from(document.querySelectorAll('input[name="price"]:checked')).map(cb => cb.value);
+  }
+
+  /* ------- RENDER PRODUCTS ------- */
+  function renderProducts() {
+    const q = searchQuery.toLowerCase().trim();
+    let filtered = allProducts;
+
+    // Filter by category
+    if (activeCategory !== 'all') {
+      filtered = filtered.filter(p => p.category === activeCategory);
+    }
+    // Filter by search query
+    if (q) {
+      filtered = filtered.filter(p =>
+        p.product_name.toLowerCase().includes(q) ||
+        p.product_code.toLowerCase().includes(q)
+      );
+    }
+    // Filter by material
+    if (selectedMaterials.length > 0) {
+      filtered = filtered.filter(p => {
+        return selectedMaterials.some(mat => p.category.toLowerCase().includes(mat.toLowerCase()));
+      });
+    }
+    // Filter by finish
+    if (selectedFinishes.length > 0) {
+      filtered = filtered.filter(p => {
+        return p.finish_options && p.finish_options.some(f => selectedFinishes.includes(f));
+      });
+    }
+    // Filter by size
+    if (selectedSizes.length > 0) {
+      filtered = filtered.filter(p => {
+        return p.sizes && p.sizes.some(s => selectedSizes.includes(s));
+      });
+    }
+    // Filter by price range
+    if (selectedPrices.length > 0) {
+      filtered = filtered.filter(p => {
+        return selectedPrices.some(pr => {
+          if (pr === 'under-500') return p.price < 500;
+          if (pr === '500-1000') return p.price >= 500 && p.price <= 1000;
+          if (pr === '1000-2000') return p.price >= 1000 && p.price <= 2000;
+          if (pr === 'above-2000') return p.price > 2000;
+          return false;
+        });
+      });
+    }
+
+    // Update results text
+    resultsText.innerHTML = `Showing <strong>${filtered.length}</strong> of <strong>${allProducts.length}</strong> products${activeCategory !== 'all' ? ' in <strong>' + activeCategory + '</strong>' : ''}`;
+
+    if (filtered.length === 0) {
+      container.innerHTML = '';
+      emptyState.classList.add('visible');
+      return;
+    }
+    emptyState.classList.remove('visible');
+
+    // Group by category
+    const grouped = {};
+    filtered.forEach(p => {
+      if (!grouped[p.category]) grouped[p.category] = [];
+      grouped[p.category].push(p);
+    });
+
+    let html = '';
+    const orderedCats = activeCategory !== 'all' ? [activeCategory] : categories;
+
+    orderedCats.forEach(cat => {
+      const items = grouped[cat];
+      if (!items || items.length === 0) return;
+      const icon = CATEGORY_ICONS[cat] || '📦';
+
+      html += `<div class="cat-section">
+        <div class="cat-section__header">
+          <div class="cat-section__icon">${icon}</div>
+          <h2 class="cat-section__title">${cat}</h2>
+          <span class="cat-section__count">${items.length} product${items.length > 1 ? 's' : ''}</span>
+        </div>
+        <div class="dyn-grid">`;
+
+      items.forEach((p, idx) => {
+        const finishes = p.finish_options || [];
+        const showFinishes = finishes.slice(0, 3);
+        const moreCount = finishes.length - 3;
+
+        html += `<div class="dyn-card" data-idx="${allProducts.indexOf(p)}">
+          <div class="dyn-card__img">
+            ${p.product_image
+              ? `<img src="${p.product_image}" alt="${p.product_name}" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'dyn-card__img-fallback\'>${icon}</div>'">`
+              : `<div class="dyn-card__img-fallback">${icon}</div>`}
+            <span class="dyn-card__badge">${p.product_code}</span>
+          </div>
+          <div class="dyn-card__body">
+            <span class="dyn-card__code">${p.product_code}</span>
+            <h3 class="dyn-card__name">${p.product_name}</h3>
+            <div style="font-weight: 700; color: var(--color-primary); margin-bottom: 8px; font-size: 15px;">₹${p.price.toLocaleString('en-IN')}</div>
+            <div class="dyn-card__finishes">
+              ${showFinishes.map(f => `<span class="dyn-card__finish-pill">${f}</span>`).join('')}
+              ${moreCount > 0 ? `<span class="dyn-card__finish-pill dyn-card__finish-pill--more">+${moreCount}</span>` : ''}
+            </div>
+            <span class="dyn-card__cta">View Details <span class="material-symbols-outlined" style="font-size:14px;">arrow_forward</span></span>
+          </div>
+        </div>`;
+      });
+
+      html += `</div></div>`;
+    });
+
+    container.innerHTML = html;
+
+    // Attach click listeners
+    container.querySelectorAll('.dyn-card').forEach(card => {
+      card.addEventListener('click', () => openModal(allProducts[parseInt(card.dataset.idx)]));
+    });
+  }
+
+  /* ------- SEARCH ------- */
+  let debounce;
+  searchInput.addEventListener('input', () => {
+    searchQuery = searchInput.value;
+    searchClear.classList.toggle('visible', searchQuery.length > 0);
+    clearTimeout(debounce);
+    debounce = setTimeout(renderProducts, 200);
+  });
+  searchClear.addEventListener('click', () => {
+    searchInput.value = '';
+    searchQuery = '';
+    searchClear.classList.remove('visible');
+    renderProducts();
+    searchInput.focus();
+  });
+  emptyReset.addEventListener('click', () => {
+    searchInput.value = '';
+    searchQuery = '';
+    activeCategory = 'all';
+    searchClear.classList.remove('visible');
+    filtersWrap.querySelectorAll('.cat-filter-pill').forEach(b => b.classList.remove('active'));
+    filtersWrap.querySelector('[data-cat="all"]').classList.add('active');
+    
+    // Clear checkboxes
+    document.querySelectorAll('#filter-sidebar input[type="checkbox"]').forEach(cb => cb.checked = false);
+    updateFilterState();
+    
+    renderProducts();
+  });
+
+  /* ------- MODAL ------- */
+  function openModal(p) {
+    const icon = CATEGORY_ICONS[p.category] || '📦';
+
+    // Image
+    if (p.product_image) {
+      modalImg.innerHTML = `<img src="${p.product_image}" alt="${p.product_name}" onerror="this.parentElement.innerHTML='<div class=\'modal-img__fallback\\'>${icon}</div>'">`;
+    } else {
+      modalImg.innerHTML = `<div class="modal-img__fallback">${icon}</div>`;
+    }
+
+    // Details
+    let detailsHTML = `
+      <span class="modal-details__code">${p.product_code}</span>
+      <h2 class="modal-details__name">${p.product_name}</h2>
+      <div style="font-size: 20px; font-weight: 700; color: var(--color-primary); margin-top: -4px;">₹${p.price.toLocaleString('en-IN')}</div>
+      <span class="modal-details__category">
+        <span class="material-symbols-outlined" style="font-size:14px;">category</span>
+        ${p.category}
+      </span>
+      <p class="modal-details__desc">${p.description}</p>`;
+
+    // Features
+    if (p.features && p.features.length) {
+      detailsHTML += `<div><p class="modal-details__label">Features</p><div class="modal-details__features">`;
+      p.features.forEach(f => {
+        detailsHTML += `<div class="modal-feature"><span class="material-symbols-outlined">check_circle</span><span>${f}</span></div>`;
+      });
+      detailsHTML += `</div></div>`;
+    }
+
+    // Sizes
+    if (p.sizes && p.sizes.length) {
+      detailsHTML += `<div><p class="modal-details__label">Available Sizes</p><div class="modal-pills">`;
+      p.sizes.forEach(s => { detailsHTML += `<span class="modal-pill">${s}</span>`; });
+      detailsHTML += `</div></div>`;
+    }
+
+    // Finishes
+    if (p.finish_options && p.finish_options.length) {
+      detailsHTML += `<div><p class="modal-details__label">Finish Options</p><div class="modal-pills">`;
+      p.finish_options.forEach(f => { detailsHTML += `<span class="modal-pill modal-pill--finish">${f}</span>`; });
+      detailsHTML += `</div></div>`;
+    }
+
+    // WhatsApp CTA
+    const waMsg = encodeURIComponent(`Hi, I'm interested in *${p.product_name}* (Code: ${p.product_code}). Please share pricing and availability details.`);
+    detailsHTML += `<a href="https://wa.me/${WA_NUMBER}?text=${waMsg}" target="_blank" rel="noopener" class="modal-whatsapp-cta">
+      <span class="material-symbols-outlined">chat</span> Enquire on WhatsApp
+    </a>`;
+
+    modalDetails.innerHTML = detailsHTML;
+    modalOverlay.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeModal() {
+    modalOverlay.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  modalClose.addEventListener('click', closeModal);
+  modalOverlay.addEventListener('click', e => { if (e.target === modalOverlay) closeModal(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+  /* ------- MOBILE FILTER TOGGLE ------- */
+  const filterBtn = document.getElementById('mobile-filter-btn');
+  const filterSidebar = document.getElementById('filter-sidebar');
+  const filterClose = document.getElementById('filter-close');
+  const filterClearAll = document.getElementById('filter-clear-all');
+
+  if (filterBtn && filterSidebar) {
+    // Create overlay backdrop for filters
+    const filterOverlay = document.createElement('div');
+    filterOverlay.className = 'filter-sidebar-overlay';
+    document.body.appendChild(filterOverlay);
+
+    function openFilters() {
+      filterSidebar.classList.add('open');
+      filterOverlay.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeFilters() {
+      filterSidebar.classList.remove('open');
+      filterOverlay.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    filterBtn.addEventListener('click', openFilters);
+    if (filterClose) filterClose.addEventListener('click', closeFilters);
+    filterOverlay.addEventListener('click', closeFilters);
+
+    // Clear all filters functionality
+    if (filterClearAll) {
+      filterClearAll.addEventListener('click', () => {
+        document.querySelectorAll('#filter-sidebar input[type="checkbox"]').forEach(cb => cb.checked = false);
+        updateFilterState();
+        renderProducts();
+        closeFilters();
+      });
+    }
+  }
+})();
+
+// Mobile navigation toggle
+(function() {
+  const navToggle = document.querySelector('.site-nav__toggle');
+  const navLinks = document.querySelector('.site-nav__links');
+  const navOverlay = document.createElement('div');
+  navOverlay.className = 'site-nav__overlay';
+  document.body.appendChild(navOverlay);
+
+  navToggle.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    navOverlay.classList.toggle('open', isOpen);
+    navToggle.querySelector('.material-symbols-outlined').textContent = isOpen ? 'close' : 'menu';
+    navToggle.setAttribute('aria-expanded', isOpen);
+  });
+
+  navOverlay.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    navOverlay.classList.remove('open');
+    navToggle.querySelector('.material-symbols-outlined').textContent = 'menu';
+    navToggle.setAttribute('aria-expanded', 'false');
+  });
+
+  navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      navOverlay.classList.remove('open');
+      navToggle.querySelector('.material-symbols-outlined').textContent = 'menu';
+      navToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+})();
+</script>
+
+  <!-- =============================================
+     FLOATING WHATSAPP FAB
+     ============================================= -->
+  <a href="https://wa.me/916396472605" class="whatsapp-fab" aria-label="Contact us on WhatsApp" target="_blank"
+    rel="noopener">
+    <span class="material-symbols-outlined" style="font-size:26px;">chat</span>
+  </a>
+
+  <!-- =============================================
+     MOBILE BOTTOM BAR
+     ============================================= -->
+  <div id="mobile-bottom-bar">
+    <a href="https://wa.me/916396472605" target="_blank" rel="noopener">
+      <span class="material-symbols-outlined" style="font-size:20px;">chat</span>
+      Chat with us on WhatsApp
+    </a>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,1702 @@
+{
+  "catalogue": {
+    "brand": "Deep Jagat",
+    "subtitle": "Locks & Accessories",
+    "edition": "2025-26 Collection",
+    "manufacturer": "Jagat Best Industries (India)",
+    "address": "Aligarh - 202001 (India)",
+    "email": "jagatbestindustries962@gmail.com",
+    "tagline": "The Luxury You Can Afford"
+  },
+  "products": [
+
+    {
+      "product_name": "PARL Series Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "PARL",
+      "description": "Complete stainless steel door kit in the PARL design featuring a clean, modern rectangular profile with parallel lines. Includes mortise handle set, pull handle and tower bolt.",
+      "features": [
+        "Complete door kit: mortise handle, pull handle, tower bolt",
+        "16x4mm tube bar construction",
+        "2+1 piece configuration",
+        "Available in 10\" and 12\" sizes",
+        "High-quality stainless steel"
+      ],
+      "finish_options": ["CP (Chrome Polish)", "Rose Gold", "Black Silver", "Vintage", "Satin CP"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/parl_series_door_kit.jpg"
+    },
+
+    {
+      "product_name": "NEW PARL Series Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "NEW PARL",
+      "description": "Updated PARL design door kit with a sleeker, slightly revised profile for a more contemporary look. Includes full door hardware set.",
+      "features": [
+        "Complete door kit: mortise handle, pull handle, tower bolt",
+        "16x4mm tube bar construction",
+        "2+1 piece configuration",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["CP (Chrome Polish)", "Rose Gold", "Black Silver", "Vintage", "Satin CP"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/new_parl_series_door_kit.jpg"
+    },
+
+    {
+      "product_name": "BEETA Series Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "BEETA",
+      "description": "Bold, angular door kit in the BEETA design featuring geometric cut-out patterns and a distinctive triangular/chevron motif. Includes mortise handle, pull handle and tower bolt.",
+      "features": [
+        "Distinctive geometric angular design with cut-out patterns",
+        "Complete door kit: mortise handle, pull handle, tower bolt",
+        "16x4mm tube bar construction",
+        "2+1 piece configuration",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["CP (Chrome Polish)", "Rose Gold", "Black Silver", "Vintage", "Satin CP"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/beeta_series_door_kit.jpg"
+    },
+
+    {
+      "product_name": "MARVEL Series Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "MARVEL",
+      "description": "Eye-catching door kit in the MARVEL design with an organic stone/pebble texture pattern on the handle plate and pull. Includes mortise handle, pull handle and tower bolt.",
+      "features": [
+        "Organic stone/pebble texture pattern design",
+        "Complete door kit: mortise handle, pull handle, tower bolt",
+        "16x4mm tube bar construction",
+        "2+1 piece configuration",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["CP (Chrome Polish)", "Rose Gold", "Black Silver", "Vintage", "Satin CP"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/marvel_series_door_kit.jpg"
+    },
+
+    {
+      "product_name": "NEW BALL Series Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "NEW BALL",
+      "description": "Classic door kit featuring a round ball-shaped knob on the mortise handle plate with floral etching details. Includes mortise handle, pull handle and tower bolt.",
+      "features": [
+        "Round ball knob on mortise handle plate",
+        "Floral etching decoration",
+        "Complete door kit: mortise handle, pull handle, tower bolt",
+        "16x4mm tube bar construction",
+        "2+1 piece configuration",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["CP (Chrome Polish)", "Rose Gold", "Black Silver", "Vintage", "Satin CP"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/new_ball_series_door_kit.jpg"
+    },
+
+    {
+      "product_name": "FLOWER BUD Series Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "FLOWER BUD",
+      "description": "Elegant door kit with a rectangular handle plate featuring a delicate flower bud engraving. The pull handle features matching floral motifs for a cohesive look.",
+      "features": [
+        "Flower bud engraving on handle plate",
+        "Matching floral motif on pull handle",
+        "Complete door kit: mortise handle, pull handle, tower bolt",
+        "16x4mm tube bar construction",
+        "2+1 piece configuration",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["CP (Chrome Polish)", "Rose Gold", "Black Silver", "Vintage", "Satin CP"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/flower_bud_series_door_kit.jpg"
+    },
+
+    {
+      "product_name": "BRICKS Series Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "BRICKS",
+      "description": "Architectural-inspired door kit with a distinctive brick-pattern texture on all components. The interlocking brick motif gives an industrial yet refined aesthetic.",
+      "features": [
+        "Brick-pattern texture on handle plate and pull",
+        "Industrial architectural aesthetic",
+        "Complete door kit: mortise handle, pull handle, tower bolt",
+        "16x4mm tube bar construction",
+        "2+1 piece configuration",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["CP (Chrome Polish)", "Rose Gold", "Black Silver", "Vintage", "Satin CP"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/bricks_series_door_kit.jpg"
+    },
+
+    {
+      "product_name": "5 LINE Series Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "5 LINE",
+      "description": "Minimalist door kit featuring five parallel horizontal line grooves across the handle plate and pull handle for a clean, contemporary design.",
+      "features": [
+        "Five parallel line groove pattern",
+        "Minimalist contemporary design",
+        "Complete door kit: mortise handle, pull handle, tower bolt",
+        "16x4mm tube bar construction",
+        "2+1 piece configuration",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["CP (Chrome Polish)", "Rose Gold", "Black Silver", "Vintage", "Satin CP"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/5_line_series_door_kit.jpg"
+    },
+
+    {
+      "product_name": "VERTICAL LINE Series Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "VERTICAL LINE",
+      "description": "Door kit with vertical line groove patterns running down the handle plate and pull handle, giving a tall and elegant appearance.",
+      "features": [
+        "Vertical line groove pattern",
+        "Tall and elegant visual appearance",
+        "Complete door kit: mortise handle, pull handle, tower bolt",
+        "16x4mm tube bar construction",
+        "2+1 piece configuration",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["CP (Chrome Polish)", "Rose Gold", "Black Silver", "Vintage", "Satin CP"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/vertical_line_series_door_kit.jpg"
+    },
+
+    {
+      "product_name": "FLOWER Series Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "FLOWER",
+      "description": "Ornate door kit with a large floral engraving on a rectangular handle plate. The pull handle features a matching curved arch shape with floral decorations.",
+      "features": [
+        "Large floral engraving on mortise plate",
+        "Curved arch pull handle with floral decoration",
+        "Complete door kit: mortise handle, pull handle, tower bolt",
+        "16x4mm tube bar construction",
+        "2+1 piece configuration",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["CP (Chrome Polish)", "Rose Gold", "Black Silver", "Vintage", "Satin CP"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/flower_series_door_kit.jpg"
+    },
+
+    {
+      "product_name": "D 1501 Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "D 1501",
+      "description": "Premium Colour Lazer finish door kit with a distinctive star/Mercedes logo cut-out pattern on the handle plate. Knurled grip bar adds tactile texture.",
+      "features": [
+        "Star/Mercedes-style cut-out logo pattern",
+        "Knurled grip on bar for secure hold",
+        "Colour Lazer finish",
+        "16x4mm construction",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["Colour Lazer"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/d1501_d1502_d1503_d1504_door_kit.jpg"
+    },
+
+    {
+      "product_name": "D 1502 Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "D 1502",
+      "description": "Premium Colour Lazer finish door kit with an elegant leaf/petal wave design on the handle plate and matching curved pull handle.",
+      "features": [
+        "Leaf/petal wave design on handle plate",
+        "Matching curved pull handle",
+        "Colour Lazer finish",
+        "16x4mm construction",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["Colour Lazer"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/d1501_d1502_d1503_d1504_door_kit.jpg"
+    },
+
+    {
+      "product_name": "D 1503 Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "D 1503",
+      "description": "White Lazer finish door kit with a two-tone horizontal stripe pattern creating a modern contrast design on the handle plate.",
+      "features": [
+        "Two-tone horizontal stripe pattern",
+        "Modern contrast design",
+        "White Lazer finish",
+        "16x4mm construction",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["White Lazer"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/d1501_d1502_d1503_d1504_door_kit.jpg"
+    },
+
+    {
+      "product_name": "D 1504 Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "D 1504",
+      "description": "White Lazer finish door kit with a checkerboard/grid pattern design for a bold graphic look.",
+      "features": [
+        "Checkerboard/grid pattern design",
+        "Bold graphic aesthetic",
+        "White Lazer finish",
+        "16x4mm construction",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["White Lazer"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/d1501_d1502_d1503_d1504_door_kit.jpg"
+    },
+
+    {
+      "product_name": "SQUARE CHECK Series Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "SQUARE CHECK",
+      "description": "Door kit with an intricate square maze/check pattern embossed on the handle plate and curved pull handle for a textured, premium look.",
+      "features": [
+        "Intricate square maze/check embossed pattern",
+        "Matching curved pull handle with pattern",
+        "Complete door kit: mortise handle, pull handle, tower bolt",
+        "16x4mm CP / 16x4mm all-finish construction",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["CP (Chrome Polish)", "Rose Gold", "Black Silver", "Vintage", "Satin CP"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/square_check_series_door_kit.jpg"
+    },
+
+    {
+      "product_name": "D 1505 Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "D 1505",
+      "description": "Door kit with diagonal line pattern on handle plate, available in Rose Gold and Vintage finishes.",
+      "features": [
+        "Diagonal stripe line pattern",
+        "16x4mm construction",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["Rose Gold", "Vintage"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/d1505_d1506_d1507_door_kit.jpg"
+    },
+
+    {
+      "product_name": "D 1506 Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "D 1506",
+      "description": "Door kit with chevron/arrow-head herringbone pattern on handle plate in Vintage finish.",
+      "features": [
+        "Chevron/herringbone arrow pattern",
+        "Vintage finish",
+        "16x4mm construction",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["Vintage"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/d1505_d1506_d1507_door_kit.jpg"
+    },
+
+    {
+      "product_name": "D 1507 Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "D 1507",
+      "description": "Door kit with military-style chevron/rank badge pattern on handle plate in Vintage finish.",
+      "features": [
+        "Military chevron/rank badge pattern",
+        "Vintage finish",
+        "16x4mm construction",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["Vintage"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/d1505_d1506_d1507_door_kit.jpg"
+    },
+
+    {
+      "product_name": "D 1508 Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "D 1508",
+      "description": "Door kit with a crosshatch/diamond grid pattern on handle plate in Vintage finish.",
+      "features": [
+        "Crosshatch/diamond grid pattern",
+        "Vintage finish",
+        "16x4mm construction",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["Vintage"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/d1508_d1509_d1510_d1511_door_kit.jpg"
+    },
+
+    {
+      "product_name": "D 1509 Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "D 1509",
+      "description": "Sleek plain rectangular handle plate door kit in Satin CP finish with a minimalist flat profile.",
+      "features": [
+        "Plain minimalist rectangular profile",
+        "Satin CP finish",
+        "16x4mm construction",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/d1508_d1509_d1510_d1511_door_kit.jpg"
+    },
+
+    {
+      "product_name": "D 1510 Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "D 1510",
+      "description": "Door kit with a round button/circle accent on handle plate in Satin CP finish.",
+      "features": [
+        "Round button/circle accent on plate",
+        "Satin CP finish",
+        "16x4mm construction",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/d1508_d1509_d1510_d1511_door_kit.jpg"
+    },
+
+    {
+      "product_name": "D 1511 Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "D 1511",
+      "description": "Door kit with a window/grid cut-out pattern on handle plate in Satin CP finish.",
+      "features": [
+        "Window/grid cut-out pattern",
+        "Satin CP finish",
+        "16x4mm construction",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/d1508_d1509_d1510_d1511_door_kit.jpg"
+    },
+
+    {
+      "product_name": "D 1512 Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "D 1512",
+      "description": "Door kit with a star/Mercedes cut-out pattern on handle plate in Satin CP, non-welded construction.",
+      "features": [
+        "Star/Mercedes cut-out pattern",
+        "Non-welded construction option",
+        "Satin CP finish",
+        "16x3mm non-welded construction",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/d1512_d1513_d1514_d1515_door_kit.jpg"
+    },
+
+    {
+      "product_name": "D 1513 Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "D 1513",
+      "description": "Door kit with Colour Lazer finish featuring a ventilation-slot cut-out pattern on handle plate.",
+      "features": [
+        "Ventilation-slot cut-out pattern",
+        "Colour Lazer finish",
+        "16x3mm welded construction",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["Colour Lazer"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/d1512_d1513_d1514_d1515_door_kit.jpg"
+    },
+
+    {
+      "product_name": "D 1514 Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "D 1514",
+      "description": "Economy Satin CP door kit with a plain curved handle plate and simple pull bar.",
+      "features": [
+        "Plain curved handle plate",
+        "Satin CP finish",
+        "14x3mm construction",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/d1512_d1513_d1514_d1515_door_kit.jpg"
+    },
+
+    {
+      "product_name": "D 1515 Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "D 1515",
+      "description": "Economy Satin CP door kit with slim flat rectangular handle plate profile.",
+      "features": [
+        "Slim flat rectangular handle plate",
+        "Satin CP finish",
+        "14x2mm construction",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/d1512_d1513_d1514_d1515_door_kit.jpg"
+    },
+
+    {
+      "product_name": "D 1516 Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "D 1516",
+      "description": "Economy Satin CP door kit with a round circle accent and floral etching on handle plate.",
+      "features": [
+        "Round circle accent with floral etching",
+        "Satin CP finish",
+        "14x2mm construction",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/d1516_d1517_d1518_d1519_door_kit.jpg"
+    },
+
+    {
+      "product_name": "D 1517 Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "D 1517",
+      "description": "Economy Satin CP door kit with parallel vertical groove lines on handle plate.",
+      "features": [
+        "Parallel vertical groove lines",
+        "Satin CP finish",
+        "14x2mm construction",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/d1516_d1517_d1518_d1519_door_kit.jpg"
+    },
+
+    {
+      "product_name": "D 1518 Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "D 1518",
+      "description": "Economy Satin CP door kit with a plain angled handle plate and straightforward bar pull.",
+      "features": [
+        "Plain angled handle plate",
+        "Satin CP finish",
+        "14x2mm construction",
+        "Available in 10\" and 12\" sizes"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/d1516_d1517_d1518_d1519_door_kit.jpg"
+    },
+
+    {
+      "product_name": "D 1519 Door Kit",
+      "category": "Stainless Steel Door Kit",
+      "product_code": "D 1519",
+      "description": "Economy Satin CP door kit with an apple-shaped cut-out motif on handle plate for a playful design.",
+      "features": [
+        "Apple-shaped cut-out motif",
+        "Satin CP finish",
+        "14x2mm construction"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["10\"", "12\""],
+      "product_image": "images/d1516_d1517_d1518_d1519_door_kit.jpg"
+    },
+
+    {
+      "product_name": "PARL Series Aldrop",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "416 (PARL)",
+      "description": "Stainless steel aldrop (door bolt) in the PARL design with a clean T-shaped handle for easy operation. Used as a locking mechanism on doors.",
+      "features": [
+        "T-shaped handle for easy grip",
+        "Clean PARL profile design",
+        "16x4mm construction (2+1)",
+        "Available in 8\", 10\", 12\", 14\" sizes",
+        "2 Pcs per Box"
+      ],
+      "finish_options": ["CP (Chrome Polish)", "Rose Gold", "Black Silver", "Satin CP", "Vintage"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/parl_series_aldrop.jpg"
+    },
+
+    {
+      "product_name": "NEW PARL Series Aldrop",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "416 (NEW PARL)",
+      "description": "Updated PARL aldrop with a refined T-bar handle profile, suitable for all door types. Available in multiple finishes.",
+      "features": [
+        "Refined T-bar handle",
+        "16x4mm construction (2+1)",
+        "Available in 8\", 10\", 12\", 14\" sizes",
+        "2 Pcs per Box"
+      ],
+      "finish_options": ["Antique", "Black Silver", "Satin CP", "Vintage"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/new_parl_series_aldrop.jpg"
+    },
+
+    {
+      "product_name": "BEETA Series Aldrop",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "416 (BEETA)",
+      "description": "Aldrop in BEETA design with angular geometric cut-outs and bold triangular motifs on the handle body. A striking security bolt for modern doors.",
+      "features": [
+        "Angular geometric cut-out design",
+        "Bold triangular handle motifs",
+        "16x4mm construction (2+1)",
+        "Available in 8\", 10\", 12\", 14\" sizes",
+        "2 Pcs per Box"
+      ],
+      "finish_options": ["Satin CP", "Rose Gold", "Vintage", "Black Silver"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/beeta_series_aldrop.jpg"
+    },
+
+    {
+      "product_name": "MARVEL Series Aldrop",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "416 (MARVEL)",
+      "description": "Aldrop in MARVEL design featuring the signature stone/pebble texture pattern on the bolt body. A visually distinctive door security bolt.",
+      "features": [
+        "Stone/pebble texture pattern on body",
+        "Visually distinctive design",
+        "16x4mm construction (2+1)",
+        "Available in 8\", 10\", 12\", 14\" sizes",
+        "2 Pcs per Box"
+      ],
+      "finish_options": ["Rose Gold", "Black Silver", "White Lazer", "Colour Lazer"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/marvel_series_aldrop.jpg"
+    },
+
+    {
+      "product_name": "U New Ball Aldrop",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "416A-421",
+      "description": "U-series aldrop with New Ball pattern (floral/ball design) on bolt body in Satin CP finish. Economy-grade design.",
+      "features": [
+        "Floral/ball pattern on bolt body",
+        "U-type bolt mechanism",
+        "16x4mm construction (2+1)",
+        "Available in 8\", 10\", 12\", 14\" sizes",
+        "2 Pcs per Box"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/u_series_aldrop_satin.jpg"
+    },
+
+    {
+      "product_name": "U Bricks Aldrop",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "416A-422",
+      "description": "U-series aldrop with brick texture pattern on bolt body in Satin CP finish.",
+      "features": [
+        "Brick texture pattern on bolt body",
+        "U-type bolt mechanism",
+        "16x4mm construction (2+1)",
+        "Available in 8\", 10\", 12\", 14\" sizes",
+        "2 Pcs per Box"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/u_series_aldrop_satin.jpg"
+    },
+
+    {
+      "product_name": "U Mercedes Aldrop",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "416A-423",
+      "description": "U-series aldrop with Mercedes-star cut-out design on bolt body in Satin CP finish.",
+      "features": [
+        "Mercedes-star cut-out design",
+        "U-type bolt mechanism",
+        "16x4mm construction (2+1)",
+        "Available in 8\", 10\", 12\", 14\" sizes",
+        "2 Pcs per Box"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/u_series_aldrop_satin.jpg"
+    },
+
+    {
+      "product_name": "U 5 Line Aldrop (Satin)",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "416A-424",
+      "description": "U-series aldrop with five horizontal line groove pattern on bolt body in Satin CP finish.",
+      "features": [
+        "Five horizontal line groove pattern",
+        "U-type bolt mechanism",
+        "16x4mm construction (2+1)",
+        "Available in 8\", 10\", 12\", 14\" sizes",
+        "2 Pcs per Box"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/u_series_aldrop_satin.jpg"
+    },
+
+    {
+      "product_name": "U Flower Bud Aldrop (Satin)",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "416A-425",
+      "description": "U-series aldrop with a flower bud scroll engraving on bolt body in Satin CP finish.",
+      "features": [
+        "Flower bud scroll engraving",
+        "U-type bolt mechanism",
+        "16x4mm construction (2+1)",
+        "Available in 8\", 10\", 12\", 14\" sizes",
+        "2 Pcs per Box"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/u_series_aldrop_satin.jpg"
+    },
+
+    {
+      "product_name": "U Flower Bud Aldrop (Vintage)",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "416A-451",
+      "description": "U-series aldrop with flower bud scroll design in Vintage finish for a warm antique look.",
+      "features": [
+        "Flower bud scroll engraving",
+        "Vintage antique finish",
+        "U-type bolt mechanism",
+        "16x4mm construction (2+1)",
+        "Available in 8\", 10\", 12\", 14\" sizes"
+      ],
+      "finish_options": ["Vintage"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/u_series_aldrop_vintage.jpg"
+    },
+
+    {
+      "product_name": "U Plus Point Aldrop",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "416A-452",
+      "description": "U-series aldrop with a plus/cross point pattern in Vintage finish.",
+      "features": [
+        "Plus/cross point pattern design",
+        "Vintage finish",
+        "16x4mm construction (2+1)",
+        "Available in 8\", 10\", 12\", 14\" sizes"
+      ],
+      "finish_options": ["Vintage"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/u_series_aldrop_vintage.jpg"
+    },
+
+    {
+      "product_name": "U 5 Line Aldrop (Satin Silver)",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "416A-453",
+      "description": "U-series aldrop with five-line pattern in Satin Silver finish.",
+      "features": [
+        "Five-line groove pattern",
+        "Satin Silver finish",
+        "16x4mm construction (2+1)",
+        "Available in 8\", 10\", 12\", 14\" sizes"
+      ],
+      "finish_options": ["Satin Silver"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/u_series_aldrop_vintage.jpg"
+    },
+
+    {
+      "product_name": "U Vertical Line Aldrop",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "416A-454",
+      "description": "U-series aldrop with vertical line grooves on bolt body in Rose Gold finish.",
+      "features": [
+        "Vertical line groove pattern",
+        "Rose Gold finish",
+        "16x4mm construction (2+1)",
+        "Available in 8\", 10\", 12\", 14\" sizes"
+      ],
+      "finish_options": ["Rose Gold"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/u_series_aldrop_vintage.jpg"
+    },
+
+    {
+      "product_name": "U Flower Aldrop",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "146A-455",
+      "description": "U-series aldrop with large flower etching in Vintage finish for a decorative look.",
+      "features": [
+        "Large flower etching design",
+        "Vintage finish",
+        "16x4mm construction (2+1)",
+        "Available in 8\", 10\", 12\", 14\" sizes"
+      ],
+      "finish_options": ["Vintage"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/u_series_aldrop_vintage.jpg"
+    },
+
+    {
+      "product_name": "Square Check Aldrop",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "416A-251",
+      "description": "Economy-grade aldrop with square check maze pattern in Matt Black finish.",
+      "features": [
+        "Square check maze pattern",
+        "Matt Black finish",
+        "16x4mm construction (2+1)",
+        "Available in 8\", 10\", 12\", 14\" sizes"
+      ],
+      "finish_options": ["Matt Black"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/u_series_aldrop_economy.jpg"
+    },
+
+    {
+      "product_name": "Arrow Aldrop",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "416A-252",
+      "description": "Economy-grade aldrop with arrow/chevron pattern in Vintage finish.",
+      "features": [
+        "Arrow/chevron pattern design",
+        "Vintage finish",
+        "16x4mm construction (2+1)",
+        "Available in 8\", 10\", 12\", 14\" sizes"
+      ],
+      "finish_options": ["Vintage"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/u_series_aldrop_economy.jpg"
+    },
+
+    {
+      "product_name": "2 Line Aldrop",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "416A-253",
+      "description": "Economy-grade aldrop with two parallel line grooves in Vintage finish.",
+      "features": [
+        "Two parallel line groove design",
+        "Vintage finish",
+        "16x4mm construction (2+1)",
+        "Available in 8\", 10\", 12\", 14\" sizes"
+      ],
+      "finish_options": ["Vintage"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/u_series_aldrop_economy.jpg"
+    },
+
+    {
+      "product_name": "Check Line Aldrop",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "416A-254",
+      "description": "Economy-grade aldrop with a checkerboard line grid pattern in Vintage finish.",
+      "features": [
+        "Checkerboard line grid pattern",
+        "Vintage finish",
+        "16x4mm construction (2+1)",
+        "Available in 8\", 10\", 12\", 14\" sizes"
+      ],
+      "finish_options": ["Vintage"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/u_series_aldrop_economy.jpg"
+    },
+
+    {
+      "product_name": "Sparrow Aldrop",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "416A-255",
+      "description": "Economy-grade aldrop with sparrow/military rank chevron emblem in Vintage finish.",
+      "features": [
+        "Sparrow/military chevron emblem",
+        "Vintage finish",
+        "16x4mm construction (2+1)",
+        "Available in 8\", 10\", 12\", 14\" sizes"
+      ],
+      "finish_options": ["Vintage"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/u_series_aldrop_economy.jpg"
+    },
+
+    {
+      "product_name": "Mercedes Aldrop (Multi-Size)",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "516A / 416A / 316AW / 316A / 214A (Mercedes)",
+      "description": "Multi-size series aldrop with Mercedes-star cut-out design available in Colour Lazer finish. Available in five different tube thickness grades.",
+      "features": [
+        "Mercedes-star cut-out design",
+        "Colour Lazer finish",
+        "Five size grades: 16x5mm to 14x2mm",
+        "Available in 8\", 10\", 12\", 14\" sizes",
+        "2 to 6 Pcs per Box depending on grade"
+      ],
+      "finish_options": ["Colour Lazer"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/multi_size_aldrop_colour_lazer.jpg"
+    },
+
+    {
+      "product_name": "3 Line Aldrop (Multi-Size)",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "516A / 416A / 316AW / 316A / 214A (3 Line)",
+      "description": "Multi-size series aldrop with three horizontal line groove design in Colour Lazer finish.",
+      "features": [
+        "Three horizontal line groove design",
+        "Colour Lazer finish",
+        "Five size grades: 16x5mm to 14x2mm",
+        "Available in 8\", 10\", 12\", 14\" sizes"
+      ],
+      "finish_options": ["Colour Lazer"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/multi_size_aldrop_colour_lazer.jpg"
+    },
+
+    {
+      "product_name": "Plus Point Aldrop (Multi-Size)",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "516A / 416A / 316AW / 316A / 214A (Plus Point)",
+      "description": "Multi-size series aldrop with a plus/cross-point window design in Satin CP finish.",
+      "features": [
+        "Plus/cross-point window design",
+        "Satin CP finish",
+        "Five size grades: 16x5mm to 14x2mm",
+        "Available in 8\", 10\", 12\", 14\" sizes"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/multi_size_aldrop_colour_lazer.jpg"
+    },
+
+    {
+      "product_name": "Burfy Aldrop (Multi-Size)",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "516A / 416A / 316AW / 316A / 214A (Burfy)",
+      "description": "Multi-size series aldrop with a flowing curved Burfy design on bolt body in Satin CP finish.",
+      "features": [
+        "Curved Burfy design",
+        "Satin CP finish",
+        "Five size grades: 16x5mm to 14x2mm",
+        "Available in 8\", 10\", 12\", 14\" sizes"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/multi_size_aldrop_colour_lazer.jpg"
+    },
+
+    {
+      "product_name": "Round Ball Aldrop (Multi-Size)",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "516A / 416A / 316AW / 316A / 214A (Round Ball)",
+      "description": "Multi-size series aldrop with a round ball indent design in Satin CP finish.",
+      "features": [
+        "Round ball indent design",
+        "Satin CP finish",
+        "Five size grades: 16x5mm to 14x2mm",
+        "Available in 8\", 10\", 12\", 14\" sizes"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/multi_size_aldrop_colour_lazer.jpg"
+    },
+
+    {
+      "product_name": "Flower Aldrop (Multi-Size)",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "516A / 416A / 316AW / 316A / 214A (Flower)",
+      "description": "Multi-size series aldrop with flower etching on bolt body in Satin CP finish.",
+      "features": [
+        "Flower etching design",
+        "Satin CP finish",
+        "Five size grades: 16x5mm to 14x2mm",
+        "Available in 8\", 10\", 12\", 14\" sizes"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/multi_size_aldrop_satin_cp.jpg"
+    },
+
+    {
+      "product_name": "Arrow Cut Aldrop (Multi-Size)",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "516A / 416A / 316AW / 316A / 214A (Arrow Cut)",
+      "description": "Multi-size series aldrop with ornate arrow-cut floral design on bolt body in Satin CP finish.",
+      "features": [
+        "Ornate arrow-cut floral design",
+        "Satin CP finish",
+        "Five size grades: 16x5mm to 14x2mm",
+        "Available in 8\", 10\", 12\", 14\" sizes"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/multi_size_aldrop_satin_cp.jpg"
+    },
+
+    {
+      "product_name": "11 No. Aldrop (Multi-Size)",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "516A / 416A / 316AW / 316A / 214A (11 No.)",
+      "description": "Multi-size series plain aldrop (No. 11 design) with a simple smooth body in Satin CP finish.",
+      "features": [
+        "Plain smooth body design",
+        "Satin CP finish",
+        "Five size grades: 16x5mm to 14x2mm",
+        "Available in 8\", 10\", 12\", 14\" sizes"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/multi_size_aldrop_satin_cp.jpg"
+    },
+
+    {
+      "product_name": "Iqoo Aldrop (Multi-Size)",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "516A / 416A / 316AW / 316A / 214A (Iqoo)",
+      "description": "Multi-size series aldrop with a plain bevelled-edge design in Satin CP finish.",
+      "features": [
+        "Plain bevelled-edge design",
+        "Satin CP finish",
+        "Five size grades: 16x5mm to 14x2mm",
+        "Available in 8\", 10\", 12\", 14\" sizes"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/multi_size_aldrop_satin_cp.jpg"
+    },
+
+    {
+      "product_name": "Deluxe Aldrop (Multi-Size)",
+      "category": "Stainless Steel Aldrops",
+      "product_code": "516A / 416A / 316AW / 316A / 214A (Deluxe)",
+      "description": "Multi-size series premium aldrop with a sculpted wave/flame Deluxe design in Colour Lazer finish.",
+      "features": [
+        "Sculpted wave/flame Deluxe design",
+        "Colour Lazer finish",
+        "Five size grades: 16x5mm to 14x2mm",
+        "Available in 8\", 10\", 12\", 14\" sizes"
+      ],
+      "finish_options": ["Colour Lazer"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/multi_size_aldrop_satin_cp.jpg"
+    },
+
+    {
+      "product_name": "D 1001 Pull Handle",
+      "category": "Stainless Steel Pull Handles",
+      "product_code": "D 1001",
+      "description": "Flat decorative pull handle with an intricate wave/chain cut-out pattern running along its length. Suitable for main doors and wardrobes.",
+      "features": [
+        "Wave/chain cut-out pattern",
+        "Flat profile design",
+        "All finishes available",
+        "Available in 8\" to 18\" sizes",
+        "2 Pcs per Box"
+      ],
+      "finish_options": ["All Finish Available"],
+      "sizes": ["8\"", "10\"", "12\"", "14\"", "16\"", "18\""],
+      "product_image": "images/d1001_d1002_d1003_d1004_pull_handles.jpg"
+    },
+
+    {
+      "product_name": "D 1002 Pull Handle",
+      "category": "Stainless Steel Pull Handles",
+      "product_code": "D 1002",
+      "description": "Flat decorative pull handle with circular scroll/Celtic knot motifs along its length.",
+      "features": [
+        "Circular scroll/Celtic knot motifs",
+        "Flat profile design",
+        "All finishes available",
+        "Available in 8\" to 18\" sizes",
+        "2 Pcs per Box"
+      ],
+      "finish_options": ["All Finish Available"],
+      "sizes": ["8\"", "10\"", "12\"", "14\"", "16\"", "18\""],
+      "product_image": "images/d1001_d1002_d1003_d1004_pull_handles.jpg"
+    },
+
+    {
+      "product_name": "D 1003 Pull Handle",
+      "category": "Stainless Steel Pull Handles",
+      "product_code": "D 1003",
+      "description": "Curved ergonomic pull handle with spiral/coil motifs at each end for decorative appeal.",
+      "features": [
+        "Curved ergonomic design",
+        "Spiral/coil end motifs",
+        "All finishes available",
+        "Available in 8\" to 18\" sizes",
+        "2 Pcs per Box"
+      ],
+      "finish_options": ["All Finish Available"],
+      "sizes": ["8\"", "10\"", "12\"", "14\"", "16\"", "18\""],
+      "product_image": "images/d1001_d1002_d1003_d1004_pull_handles.jpg"
+    },
+
+    {
+      "product_name": "D 1004 Pull Handle",
+      "category": "Stainless Steel Pull Handles",
+      "product_code": "D 1004",
+      "description": "Straight bar pull handle with round disc end caps for a clean, minimalist industrial look.",
+      "features": [
+        "Straight bar design",
+        "Round disc end caps",
+        "Minimalist industrial aesthetic",
+        "All finishes available",
+        "Available in 8\" to 18\" sizes",
+        "2 Pcs per Box"
+      ],
+      "finish_options": ["All Finish Available"],
+      "sizes": ["8\"", "10\"", "12\"", "14\"", "16\"", "18\""],
+      "product_image": "images/d1001_d1002_d1003_d1004_pull_handles.jpg"
+    },
+
+    {
+      "product_name": "D 1202 Pull Handle (Round Rose)",
+      "category": "Stainless Steel Pull Handles",
+      "product_code": "D 1202",
+      "description": "Slim straight bar pull handle with round rose/base mount, plain smooth finish.",
+      "features": [
+        "Slim straight bar",
+        "Round rose/base mount",
+        "Plain smooth finish",
+        "All finishes available",
+        "Available in 8\" to 14\" sizes",
+        "6 Pcs per Box"
+      ],
+      "finish_options": ["CP (Chrome Polish)", "All Finish"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/d1202_to_d1208_pull_handles.jpg"
+    },
+
+    {
+      "product_name": "D 1203 Pull Handle",
+      "category": "Stainless Steel Pull Handles",
+      "product_code": "D 1203",
+      "description": "Pull handle with a decorative ball-tipped end on round rose mount.",
+      "features": [
+        "Ball-tipped decorative end",
+        "Round rose mount",
+        "All finishes available",
+        "Available in 8\" to 14\" sizes",
+        "6 Pcs per Box"
+      ],
+      "finish_options": ["CP (Chrome Polish)", "All Finish"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/d1202_to_d1208_pull_handles.jpg"
+    },
+
+    {
+      "product_name": "D 1204 Pull Handle",
+      "category": "Stainless Steel Pull Handles",
+      "product_code": "D 1204",
+      "description": "Pull handle with a textured/knurled bar grip on round rose mount for improved grip.",
+      "features": [
+        "Knurled/textured bar for improved grip",
+        "Round rose mount",
+        "All finishes available",
+        "Available in 8\" to 14\" sizes",
+        "6 Pcs per Box"
+      ],
+      "finish_options": ["CP (Chrome Polish)", "All Finish"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/d1202_to_d1208_pull_handles.jpg"
+    },
+
+    {
+      "product_name": "D 1205 Pull Handle",
+      "category": "Stainless Steel Pull Handles",
+      "product_code": "D 1205",
+      "description": "Slim straight pull handle with flattened oval end mounts.",
+      "features": [
+        "Slim straight bar",
+        "Flattened oval end mounts",
+        "All finishes available",
+        "Available in 8\" to 14\" sizes",
+        "6 Pcs per Box"
+      ],
+      "finish_options": ["CP (Chrome Polish)", "All Finish"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/d1202_to_d1208_pull_handles.jpg"
+    },
+
+    {
+      "product_name": "D 1206 Pull Handle",
+      "category": "Stainless Steel Pull Handles",
+      "product_code": "D 1206",
+      "description": "Pull handle with a stone/pebble-texture knurled grip bar on round rose mount.",
+      "features": [
+        "Stone/pebble texture knurled grip",
+        "Round rose mount",
+        "All finishes available",
+        "Available in 8\" to 14\" sizes",
+        "6 Pcs per Box"
+      ],
+      "finish_options": ["CP (Chrome Polish)", "All Finish"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/d1202_to_d1208_pull_handles.jpg"
+    },
+
+    {
+      "product_name": "D 1207 Pull Handle",
+      "category": "Stainless Steel Pull Handles",
+      "product_code": "D 1207",
+      "description": "Pull handle with a crocodile/scale-texture grip bar on round rose mount.",
+      "features": [
+        "Crocodile/scale-texture grip",
+        "Round rose mount",
+        "All finishes available",
+        "Available in 8\" to 14\" sizes",
+        "6 Pcs per Box"
+      ],
+      "finish_options": ["CP (Chrome Polish)", "All Finish"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/d1202_to_d1208_pull_handles.jpg"
+    },
+
+    {
+      "product_name": "D 1208 Pull Handle",
+      "category": "Stainless Steel Pull Handles",
+      "product_code": "D 1208",
+      "description": "Pull handle with bamboo/ring-segment bar grip on round rose mount.",
+      "features": [
+        "Bamboo/ring-segment bar grip",
+        "Round rose mount",
+        "All finishes available",
+        "Available in 8\" to 14\" sizes",
+        "6 Pcs per Box"
+      ],
+      "finish_options": ["CP (Chrome Polish)", "All Finish"],
+      "sizes": ["8\"", "10\"", "12\"", "14\""],
+      "product_image": "images/d1202_to_d1208_pull_handles.jpg"
+    },
+
+    {
+      "product_name": "D 1209 Cabinet Handle",
+      "category": "Stainless Steel Cabinet Handles",
+      "product_code": "D 1209",
+      "description": "Cabinet handle with a classic banded/ringed bar and large round rose base, suitable for cabinets and wardrobes.",
+      "features": [
+        "Banded/ringed bar design",
+        "Large round rose base",
+        "All finishes available",
+        "Available in 6\", 8\", 10\", 12\" sizes",
+        "6 Pcs per Box"
+      ],
+      "finish_options": ["All Finish Available"],
+      "sizes": ["6\"", "8\"", "10\"", "12\""],
+      "product_image": "images/d1209_d1210_d1211_d1212_cabinet_handles.jpg"
+    },
+
+    {
+      "product_name": "D 1210 Cabinet Handle",
+      "category": "Stainless Steel Cabinet Handles",
+      "product_code": "D 1210",
+      "description": "Cabinet handle with a banded bar and decorative ringed collar at mounting point.",
+      "features": [
+        "Banded bar design",
+        "Decorative ringed collar",
+        "All finishes available",
+        "Available in 6\", 8\", 10\", 12\" sizes",
+        "6 Pcs per Box"
+      ],
+      "finish_options": ["All Finish Available"],
+      "sizes": ["6\"", "8\"", "10\"", "12\""],
+      "product_image": "images/d1209_d1210_d1211_d1212_cabinet_handles.jpg"
+    },
+
+    {
+      "product_name": "D 1211 Cabinet Handle",
+      "category": "Stainless Steel Cabinet Handles",
+      "product_code": "D 1211",
+      "description": "Cabinet handle with a cylindrical ringed/banded bar on oval flat base plate.",
+      "features": [
+        "Cylindrical ringed/banded bar",
+        "Oval flat base plate",
+        "All finishes available",
+        "Available in 6\", 8\", 10\", 12\" sizes",
+        "6 Pcs per Box"
+      ],
+      "finish_options": ["All Finish Available"],
+      "sizes": ["6\"", "8\"", "10\"", "12\""],
+      "product_image": "images/d1209_d1210_d1211_d1212_cabinet_handles.jpg"
+    },
+
+    {
+      "product_name": "D 1212 Cabinet Handle",
+      "category": "Stainless Steel Cabinet Handles",
+      "product_code": "D 1212",
+      "description": "Cabinet handle with a smooth cylindrical bar on oval flat base plate.",
+      "features": [
+        "Smooth cylindrical bar",
+        "Oval flat base plate",
+        "All finishes available",
+        "Available in 6\", 8\", 10\", 12\" sizes",
+        "6 Pcs per Box"
+      ],
+      "finish_options": ["All Finish Available"],
+      "sizes": ["6\"", "8\"", "10\"", "12\""],
+      "product_image": "images/d1209_d1210_d1211_d1212_cabinet_handles.jpg"
+    },
+
+    {
+      "product_name": "D 1001 Cabinet Handle",
+      "category": "Stainless Steel Cabinet Handles",
+      "product_code": "D 1001 (Cabinet)",
+      "description": "Cabinet/drawer handle with a square-profile U-shaped design in multiple finishes. Clean, modern look suitable for kitchen and wardrobe drawers.",
+      "features": [
+        "Square-profile U-shape",
+        "Multiple finish options",
+        "Available in 4\" to 12\" sizes",
+        "Suitable for kitchen and wardrobe drawers"
+      ],
+      "finish_options": ["Rose Vengi", "Rose Gold", "Gold", "CP", "All Finish"],
+      "sizes": ["4\"", "6\"", "8\"", "10\"", "12\""],
+      "product_image": "images/d1001_d1002_d1003_d1004_cabinet_handles.jpg"
+    },
+
+    {
+      "product_name": "D 1002 Cabinet Handle",
+      "category": "Stainless Steel Cabinet Handles",
+      "product_code": "D 1002 (Cabinet)",
+      "description": "Cabinet/drawer handle with a curved arch profile and tapered ends for a sleek contemporary look.",
+      "features": [
+        "Curved arch profile",
+        "Tapered ends",
+        "Multiple finish options",
+        "Available in 4\" to 12\" sizes"
+      ],
+      "finish_options": ["Rose Vengi", "Rose Gold", "Gold", "CP", "All Finish"],
+      "sizes": ["4\"", "6\"", "8\"", "10\"", "12\""],
+      "product_image": "images/d1001_d1002_d1003_d1004_cabinet_handles.jpg"
+    },
+
+    {
+      "product_name": "D 1003 Cabinet Handle",
+      "category": "Stainless Steel Cabinet Handles",
+      "product_code": "D 1003 (Cabinet)",
+      "description": "Cabinet/drawer handle with a flat-profile square-edge bar design.",
+      "features": [
+        "Flat-profile square-edge bar",
+        "Multiple finish options",
+        "Available in 4\" to 12\" sizes"
+      ],
+      "finish_options": ["Rose Vengi", "Rose Gold", "Gold", "CP", "All Finish"],
+      "sizes": ["4\"", "6\"", "8\"", "10\"", "12\""],
+      "product_image": "images/d1001_d1002_d1003_d1004_cabinet_handles.jpg"
+    },
+
+    {
+      "product_name": "D 1004 Cabinet Handle",
+      "category": "Stainless Steel Cabinet Handles",
+      "product_code": "D 1004 (Cabinet)",
+      "description": "Cabinet/drawer handle with a high-arch curved profile and broad tapered ends.",
+      "features": [
+        "High-arch curved profile",
+        "Broad tapered ends",
+        "Multiple finish options",
+        "Available in 4\" to 12\" sizes"
+      ],
+      "finish_options": ["Rose Vengi", "Rose Gold", "Gold", "CP", "All Finish"],
+      "sizes": ["4\"", "6\"", "8\"", "10\"", "12\""],
+      "product_image": "images/d1001_d1002_d1003_d1004_cabinet_handles.jpg"
+    },
+
+    {
+      "product_name": "D 1005 Cabinet Handle",
+      "category": "Stainless Steel Cabinet Handles",
+      "product_code": "D 1005",
+      "description": "Cabinet handle with a slim rectangular bar and square flat base mounts.",
+      "features": [
+        "Slim rectangular bar",
+        "Square flat base mounts",
+        "Available in 4\" to 12\" sizes",
+        "Multiple finish options"
+      ],
+      "finish_options": ["Rose Vengi", "Rose Gold", "Gold", "CP", "All Finish"],
+      "sizes": ["4\"", "6\"", "8\"", "10\"", "12\""],
+      "product_image": "images/d1005_d1006_d1007_d1008_cabinet_handles.jpg"
+    },
+
+    {
+      "product_name": "D 1006 Cabinet Handle",
+      "category": "Stainless Steel Cabinet Handles",
+      "product_code": "D 1006",
+      "description": "Cabinet handle with a slim bar featuring a slight curve and clean square base mounts.",
+      "features": [
+        "Slim bar with slight curve",
+        "Clean square base mounts",
+        "Available in 4\" to 12\" sizes",
+        "Multiple finish options"
+      ],
+      "finish_options": ["Rose Vengi", "Rose Gold", "Gold", "CP", "All Finish"],
+      "sizes": ["4\"", "6\"", "8\"", "10\"", "12\""],
+      "product_image": "images/d1005_d1006_d1007_d1008_cabinet_handles.jpg"
+    },
+
+    {
+      "product_name": "D 1007 Cabinet Handle",
+      "category": "Stainless Steel Cabinet Handles",
+      "product_code": "D 1007",
+      "description": "Cabinet handle with a dual-line grooved bar for subtle texture and grip.",
+      "features": [
+        "Dual-line groove on bar",
+        "Subtle texture and grip",
+        "Available in 4\" to 12\" sizes",
+        "Multiple finish options"
+      ],
+      "finish_options": ["Rose Vengi", "Rose Gold", "Gold", "CP", "All Finish"],
+      "sizes": ["4\"", "6\"", "8\"", "10\"", "12\""],
+      "product_image": "images/d1005_d1006_d1007_d1008_cabinet_handles.jpg"
+    },
+
+    {
+      "product_name": "D 1008 Cabinet Handle",
+      "category": "Stainless Steel Cabinet Handles",
+      "product_code": "D 1008",
+      "description": "Large premium cabinet handle with a broad flat top-hat profile, suitable for main cabinet doors.",
+      "features": [
+        "Broad flat top-hat profile",
+        "Larger size range (6\" to 12\")",
+        "Multiple finish options"
+      ],
+      "finish_options": ["Rose Vengi", "Rose Gold", "Gold", "CP", "All Finish"],
+      "sizes": ["6\"", "8\"", "10\"", "12\""],
+      "product_image": "images/d1005_d1006_d1007_d1008_cabinet_handles.jpg"
+    },
+
+    {
+      "product_name": "D 510 Hook Rail",
+      "category": "Stainless Steel & Aluminium Hooks",
+      "product_code": "D 510",
+      "description": "Stainless steel wall-mounted hook rail with multiple single-curved hooks on a flat bar. Available in all sizes (4-point to 10-point).",
+      "features": [
+        "Single-curved hooks on flat bar",
+        "Multiple hook configurations (4, 6, 8, 10 hooks)",
+        "Wall-mounted design",
+        "All size available",
+        "12 Pcs per Box"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["4-Point", "6-Point", "8-Point", "10-Point"],
+      "product_image": "images/d510_to_d519_hooks.jpg"
+    },
+
+    {
+      "product_name": "D 511 Hook Rail",
+      "category": "Stainless Steel & Aluminium Hooks",
+      "product_code": "D 511",
+      "description": "Stainless steel hook rail with straight-point hooks on a flat bar for heavy-duty hanging.",
+      "features": [
+        "Straight-point hooks",
+        "Multiple hook configurations",
+        "Wall-mounted design",
+        "6 Pcs per Box"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["4-Point", "6-Point", "8-Point", "10-Point"],
+      "product_image": "images/d510_to_d519_hooks.jpg"
+    },
+
+    {
+      "product_name": "D 512 Hook Rail",
+      "category": "Stainless Steel & Aluminium Hooks",
+      "product_code": "D 512",
+      "description": "Stainless steel hook rail with J-curve hooks for smooth hanging.",
+      "features": [
+        "J-curve hooks",
+        "Multiple hook configurations",
+        "Wall-mounted design",
+        "6 Pcs per Box"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["4-Point", "6-Point", "8-Point", "10-Point"],
+      "product_image": "images/d510_to_d519_hooks.jpg"
+    },
+
+    {
+      "product_name": "D 513 Hook Rail",
+      "category": "Stainless Steel & Aluminium Hooks",
+      "product_code": "D 513",
+      "description": "Stainless steel hook rail with double-pronged hooks for versatile hanging.",
+      "features": [
+        "Double-pronged hooks",
+        "Multiple hook configurations",
+        "Wall-mounted design",
+        "12 Pcs per Box"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["4-Point", "6-Point", "8-Point", "10-Point"],
+      "product_image": "images/d510_to_d519_hooks.jpg"
+    },
+
+    {
+      "product_name": "D 514 Hook Rail",
+      "category": "Stainless Steel & Aluminium Hooks",
+      "product_code": "D 514",
+      "description": "Aluminium hook rail with coloured bar (copper-tone) and black U-shaped hooks for a two-tone aesthetic.",
+      "features": [
+        "Two-tone aluminium design",
+        "Coloured bar with black hooks",
+        "Multiple hook configurations",
+        "6 Pcs per Box"
+      ],
+      "finish_options": ["Copper/Black Two-Tone"],
+      "sizes": ["4-Point", "6-Point", "8-Point", "10-Point"],
+      "product_image": "images/d510_to_d519_hooks.jpg"
+    },
+
+    {
+      "product_name": "D 515 Hook Rail",
+      "category": "Stainless Steel & Aluminium Hooks",
+      "product_code": "D 515",
+      "description": "Aluminium hook rail with grey bar and black hooks for a modern contrast design.",
+      "features": [
+        "Grey bar with black hooks",
+        "Modern contrast design",
+        "Multiple hook configurations",
+        "6 Pcs per Box"
+      ],
+      "finish_options": ["Grey/Black Two-Tone"],
+      "sizes": ["4-Point", "6-Point", "8-Point", "10-Point"],
+      "product_image": "images/d510_to_d519_hooks.jpg"
+    },
+
+    {
+      "product_name": "D 516 Hook Rail",
+      "category": "Stainless Steel & Aluminium Hooks",
+      "product_code": "D 516",
+      "description": "Aluminium hook rail with red bar and silver hooks for a bold accent design.",
+      "features": [
+        "Red bar with silver hooks",
+        "Bold accent design",
+        "Multiple hook configurations",
+        "6 Pcs per Box"
+      ],
+      "finish_options": ["Red/Silver Two-Tone"],
+      "sizes": ["4-Point", "6-Point", "8-Point", "10-Point"],
+      "product_image": "images/d510_to_d519_hooks.jpg"
+    },
+
+    {
+      "product_name": "D 517 Hook Rail",
+      "category": "Stainless Steel & Aluminium Hooks",
+      "product_code": "D 517",
+      "description": "Hook rail with black bar and patterned dual-tone hooks.",
+      "features": [
+        "Black bar with patterned hooks",
+        "Multiple hook configurations",
+        "6 Pcs per Box"
+      ],
+      "finish_options": ["Black/Gold Two-Tone"],
+      "sizes": ["4-Point", "6-Point", "8-Point", "10-Point"],
+      "product_image": "images/d510_to_d519_hooks.jpg"
+    },
+
+    {
+      "product_name": "D 518 Hook Rail",
+      "category": "Stainless Steel & Aluminium Hooks",
+      "product_code": "D 518",
+      "description": "Premium hook rail with gold-tone bar and matching gold hooks.",
+      "features": [
+        "Gold-tone bar and matching hooks",
+        "Premium appearance",
+        "Multiple hook configurations",
+        "6 Pcs per Box"
+      ],
+      "finish_options": ["Gold"],
+      "sizes": ["4-Point", "6-Point", "8-Point", "10-Point"],
+      "product_image": "images/d510_to_d519_hooks.jpg"
+    },
+
+    {
+      "product_name": "D 519 Hook Rail",
+      "category": "Stainless Steel & Aluminium Hooks",
+      "product_code": "D 519",
+      "description": "Hook rail with brown/dark bar and contrasting black hooks.",
+      "features": [
+        "Brown/dark bar with black hooks",
+        "Multiple hook configurations",
+        "6 Pcs per Box"
+      ],
+      "finish_options": ["Brown/Black Two-Tone"],
+      "sizes": ["4-Point", "6-Point", "8-Point", "10-Point"],
+      "product_image": "images/d510_to_d519_hooks.jpg"
+    },
+
+    {
+      "product_name": "D 601 Window / Door Handle",
+      "category": "Stainless Steel Accessories",
+      "product_code": "D 601",
+      "description": "Small flat bracket/handle for windows and light doors. Plain smooth design.",
+      "features": [
+        "Plain smooth flat design",
+        "Lightweight construction",
+        "Available in 2mm, 3mm, 4mm thickness",
+        "Sizes: 5\" to 8\"",
+        "All sizes available"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["5\"", "6\"", "7\"", "8\""],
+      "product_image": "images/d601_to_d606_d651_to_d655_accessories.jpg"
+    },
+
+    {
+      "product_name": "D 602 Window / Door Handle",
+      "category": "Stainless Steel Accessories",
+      "product_code": "D 602",
+      "description": "Small flat bracket handle with a slight curve for window/light door use.",
+      "features": [
+        "Slight curve profile",
+        "Available in 2mm, 3mm, 4mm thickness",
+        "Sizes: 5\" to 8\""
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["5\"", "6\"", "7\"", "8\""],
+      "product_image": "images/d601_to_d606_d651_to_d655_accessories.jpg"
+    },
+
+    {
+      "product_name": "D 603 Window / Door Handle",
+      "category": "Stainless Steel Accessories",
+      "product_code": "D 603",
+      "description": "Window handle with a floral etching for a decorative appearance.",
+      "features": [
+        "Floral etching decoration",
+        "Available in 2mm, 3mm, 4mm thickness",
+        "Sizes: 5\" to 8\""
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["5\"", "6\"", "7\"", "8\""],
+      "product_image": "images/d601_to_d606_d651_to_d655_accessories.jpg"
+    },
+
+    {
+      "product_name": "D 604 Window / Door Handle",
+      "category": "Stainless Steel Accessories",
+      "product_code": "D 604",
+      "description": "Window handle with an arched curved design for ergonomic grip.",
+      "features": [
+        "Arched curved design",
+        "Available in 2mm, 3mm, 4mm thickness",
+        "Sizes: 5\" to 8\""
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["5\"", "6\"", "7\"", "8\""],
+      "product_image": "images/d601_to_d606_d651_to_d655_accessories.jpg"
+    },
+
+    {
+      "product_name": "D 605 Window / Door Handle",
+      "category": "Stainless Steel Accessories",
+      "product_code": "D 605",
+      "description": "Larger window handle with a comfort-grip curved design.",
+      "features": [
+        "Comfort-grip curved design",
+        "Heavier gauge construction",
+        "Available in 2mm, 3mm, 4mm thickness",
+        "Sizes: 5\" to 8\""
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["5\"", "6\"", "7\"", "8\""],
+      "product_image": "images/d601_to_d606_d651_to_d655_accessories.jpg"
+    },
+
+    {
+      "product_name": "D 606 Window / Door Handle",
+      "category": "Stainless Steel Accessories",
+      "product_code": "D 606",
+      "description": "Window handle with a rounded ball end for easy grip.",
+      "features": [
+        "Rounded ball end",
+        "Available in 2mm, 3mm, 4mm thickness",
+        "Sizes: 5\" to 8\""
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["5\"", "6\"", "7\"", "8\""],
+      "product_image": "images/d601_to_d606_d651_to_d655_accessories.jpg"
+    },
+
+    {
+      "product_name": "D 651 Tower Bolt (Flat)",
+      "category": "Stainless Steel Accessories",
+      "product_code": "D 651",
+      "description": "Heavy-duty flat tower bolt for door security. Available in light and heavy grades.",
+      "features": [
+        "Flat profile tower bolt",
+        "Heavy-duty construction",
+        "Available in 4\", 6\", 8\", 10\" sizes",
+        "Light and heavy grades",
+        "12 Pcs per Box"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["4\"", "6\"", "8\"", "10\""],
+      "product_image": "images/d601_to_d606_d651_to_d655_accessories.jpg"
+    },
+
+    {
+      "product_name": "D 652 Tower Bolt (Cylindrical)",
+      "category": "Stainless Steel Accessories",
+      "product_code": "D 652",
+      "description": "Cylindrical tower bolt with a knurled thumb-turn for easy operation. Suitable for main doors.",
+      "features": [
+        "Cylindrical bolt body",
+        "Knurled thumb-turn",
+        "Available in 6\", 8\", 10\" sizes",
+        "12 Pcs per Box"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["6\"", "8\"", "10\""],
+      "product_image": "images/d601_to_d606_d651_to_d655_accessories.jpg"
+    },
+
+    {
+      "product_name": "D 653 Hasp & Staple",
+      "category": "Stainless Steel Accessories",
+      "product_code": "D 653",
+      "description": "Stainless steel hasp and staple security lock fitting for padlocking doors.",
+      "features": [
+        "Hasp and staple configuration",
+        "Designed for padlock use",
+        "Available in 5\" and 6\"",
+        "Light and heavy grades",
+        "12 Pcs per Box"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["5\"", "6\""],
+      "product_image": "images/d601_to_d606_d651_to_d655_accessories.jpg"
+    },
+
+    {
+      "product_name": "D 654 Door Hook Latch",
+      "category": "Stainless Steel Accessories",
+      "product_code": "D 654",
+      "description": "Stainless steel door hook/latch fitting for securing screen and lightweight doors.",
+      "features": [
+        "Hook-and-eye latch mechanism",
+        "Lightweight door security",
+        "Available by weight (50gm to 100gm)"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["50gm", "70gm", "80gm", "100gm"],
+      "product_image": "images/d601_to_d606_d651_to_d655_accessories.jpg"
+    },
+
+    {
+      "product_name": "D 655 Draw Back Latch",
+      "category": "Stainless Steel Accessories",
+      "product_code": "D 655",
+      "description": "Small draw-back latch fitting for cupboard and cabinet doors.",
+      "features": [
+        "Draw-back latch mechanism",
+        "Suitable for cupboards and cabinets",
+        "Compact design"
+      ],
+      "finish_options": ["Satin CP"],
+      "sizes": ["50gm"],
+      "product_image": "images/d601_to_d606_d651_to_d655_accessories.jpg"
+    }
+
+  ]
+}
