@@ -14,9 +14,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <!-- <link rel="stylesheet" href="door-animation.css" /> -->
 </head>
 
 <body>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <!-- GSAP Animation Library (disabled) -->
+  <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script> -->
+  <!-- Door Opening Animation (disabled) -->
+  <!-- <script src="door-animation.js"></script> -->
 
   <!-- =============================================
      STICKY NAVIGATION
@@ -32,12 +39,12 @@
         <a href="catalogue.html">Catalogue</a>
         <a href="index (3).html#excellence" class="active">Excellence</a>
         <a href="index (3).html#contact">Contact</a>
-        <a href="https://wa.me/916396472605" class="site-nav__mobile-cta" target="_blank" rel="noopener">
+        <a href="https://wa.me/916396472605?text=Hi%20Deep%20Jagat%2C%20I%20have%20a%20query%20about%20your%20products.%20Could%20you%20please%20help%20me%3F" class="site-nav__mobile-cta" target="_blank" rel="noopener">
           <span class="material-symbols-outlined" style="font-size:16px;">chat</span>
           WhatsApp
         </a>
       </div>
-      <a href="https://wa.me/916396472605" class="site-nav__cta" target="_blank" rel="noopener">
+      <a href="https://wa.me/916396472605?text=Hi%20Deep%20Jagat%2C%20I%20have%20a%20query%20about%20your%20products.%20Could%20you%20please%20help%20me%3F" class="site-nav__cta" target="_blank" rel="noopener">
         <span class="material-symbols-outlined" style="font-size:16px;">chat</span>
         WhatsApp
       </a>
@@ -64,14 +71,14 @@
         <p class="hero__subtitle">Engineering superior security solutions with precision-crafted architectural hardware
           designed for modern durability and timeless elegance.</p>
         <div class="hero__actions">
-          <a href="#catalogue" class="btn btn-primary">
+          <a href="#products" class="btn btn-primary">
             View Catalogue
             <span class="material-symbols-outlined" style="font-size:16px;">arrow_forward</span>
           </a>
           <a href="catalogue.pdf" download class="btn btn-download-hero">
             📄 Download Catalogue
           </a>
-          <a href="#contact" class="btn btn-secondary" style="border-color:rgba(255,255,255,0.6);color:#fff;">
+          <a href="#dealer-contact" class="btn btn-secondary" style="border-color:rgba(255,255,255,0.6);color:#fff;">
             Become a Distributor
           </a>
         </div>
@@ -85,15 +92,15 @@
       <div class="about-strip__inner"
         style="max-width:var(--container-max);padding:var(--sp-stack-md) var(--sp-margin-mob);">
         <div class="about-stat">
-          <span class="about-stat__number">16+</span>
+          <span class="about-stat__number" data-count-to="16">0</span>+
           <span class="about-stat__label">Years of Expertise</span>
         </div>
         <div class="about-stat">
-          <span class="about-stat__number">20+</span>
+          <span class="about-stat__number" data-count-to="20">0</span>+
           <span class="about-stat__label">Premium Finishes</span>
         </div>
         <div class="about-stat" style="display:none;" data-desktop>
-          <span class="about-stat__number">500+</span>
+          <span class="about-stat__number" data-count-to="500">0</span>+
           <span class="about-stat__label">Dealer Network</span>
         </div>
         <div class="about-stat" style="display:none;" data-desktop>
@@ -109,7 +116,7 @@
     <section class="section-py" id="story">
       <div class="container">
         <div class="two-col">
-          <div class="two-col__text">
+          <div class="two-col__text reveal--left">
             <span class="two-col__kicker">Our Story</span>
             <h2 class="two-col__title">Since 2010, Deep Jagat has been delivering safety, security, durability and
               unmatched value.</h2>
@@ -119,7 +126,7 @@
               artisan finishing to create hardware that stands the test of time.</p>
             <p class="two-col__body"><strong>Deep Jagat</strong> is a leading manufacturer of locks, pull handles, mortise locks and architectural hardware in <strong>Aligarh, Uttar Pradesh, India</strong>.</p>
           </div>
-          <div class="two-col__media">
+          <div class="two-col__media reveal--right">
             <img src="images/brass_door_handle.png" alt="Premium brass door handle — artisan craftsmanship" />
           </div>
         </div>
@@ -140,7 +147,7 @@
         </div>
         <div class="pillars-grid">
 
-          <div class="card">
+          <div class="card reveal reveal-delay-1">
             <div class="card__icon">
               <span class="material-symbols-outlined">architecture</span>
             </div>
@@ -149,7 +156,7 @@
               feels as premium as it looks.</p>
           </div>
 
-          <div class="card">
+          <div class="card reveal reveal-delay-2">
             <div class="card__icon">
               <span class="material-symbols-outlined">lock</span>
             </div>
@@ -158,7 +165,7 @@
               mind in high-stress environments.</p>
           </div>
 
-          <div class="card">
+          <div class="card reveal reveal-delay-3">
             <div class="card__icon">
               <span class="material-symbols-outlined">shield</span>
             </div>
@@ -179,7 +186,7 @@
     <section class="section-py">
       <div class="container">
         <div class="two-col two-col--reverse">
-          <div class="two-col__text">
+          <div class="two-col__text reveal--right">
             <span class="two-col__kicker">Our Story</span>
             <h2 class="two-col__title">Forging the Future Since 2010</h2>
             <div class="two-col__divider"></div>
@@ -191,7 +198,7 @@
               globally. Every piece is a testament to our commitment to structural integrity and industrial
               sophistication.</p>
           </div>
-          <div class="two-col__media">
+          <div class="two-col__media reveal--left">
             <img src="images/cnc_facility.png" alt="State-of-the-art CNC manufacturing facility" />
           </div>
         </div>
@@ -210,7 +217,7 @@
           <h2 class="section-header__title">Inside Deep Jagat Manufacturing</h2>
           <p class="section-header__sub">Take a 30-second virtual tour of our state-of-the-art facilities in Aligarh and see how we engineer high-security locks.</p>
         </div>
-        <div class="video-container">
+        <div class="video-container reveal--scale">
           <div class="video-wrapper">
             <video id="factory-video-player" poster="images/factory_video_thumbnail.png" preload="none" playsinline>
               <source src="https://assets.mixkit.co/videos/preview/mixkit-automated-robotic-arm-working-in-a-factory-43187-large.mp4" type="video/mp4">
@@ -394,7 +401,7 @@
     <section class="section-py manufacturing-section" id="manufacturing">
       <div class="container">
         <div class="manufacturing-grid">
-          <div class="manufacturing__text">
+          <div class="manufacturing__text reveal--left">
             <p class="section-eyebrow">Industrial Precision</p>
             <h2 class="manufacturing__title">Manufacturing Excellence In Every Lock</h2>
             <p class="manufacturing__body">Our state-of-the-art facility integrates robotics and human expertise to
@@ -426,7 +433,7 @@
               </div>
             </div>
           </div>
-          <div class="manufacturing__media">
+          <div class="manufacturing__media reveal--right">
             <img src="images/cnc_facility.png" alt="Deep Jagat manufacturing facility" />
           </div>
         </div>
@@ -438,7 +445,7 @@
     <!-- =============================================
      FEATURED PRODUCTS (Dynamic from products.json)
      ============================================= -->
-    <section class="section-py" id="catalogue" id="products">
+    <section class="section-py" id="products">
       <div class="container">
         <div class="section-header" style="text-align:left;margin-bottom:var(--sp-stack-md);">
           <p class="section-header__eyebrow">Product Catalogue</p>
@@ -461,10 +468,10 @@
     <!-- =============================================
      DEALER INQUIRY FORM SECTION
      ============================================= -->
-    <section class="section-py dealer-section" id="contact">
+    <section class="section-py dealer-section" id="dealer-contact">
       <div class="container">
         <div class="two-col">
-          <div class="two-col__text">
+          <div class="two-col__text reveal--left">
             <span class="two-col__kicker">Partner with Us</span>
             <h2 class="two-col__title">Become an Authorized Dealer</h2>
             <div class="two-col__divider"></div>
@@ -484,7 +491,7 @@
               </div>
             </div>
           </div>
-          <div class="dealer-form-card">
+          <div class="dealer-form-card reveal--right" id="dealer-form-card">
             <form id="dealer-form" class="dealer-form">
               <div class="form-group">
                 <label for="dealer-name" class="form-label">Name *</label>
@@ -540,7 +547,7 @@
      MANUFACTURING IMAGE BANNER
      ============================================= -->
     <section style="padding:0 var(--sp-margin-mob) var(--sp-stack-lg);max-width:var(--container-max);margin:0 auto;">
-      <div class="image-banner">
+      <div class="image-banner reveal--scale">
         <img src="images/manufacturing_banner.png" alt="Precision manufacturing — Engineering the Future" />
         <div class="image-banner__overlay" aria-hidden="true"></div>
         <div class="image-banner__content">
@@ -588,7 +595,7 @@
         </div>
       </div>
       <div class="site-footer__bottom">
-        <p class="site-footer__copy">© 2024 Deep Jagat Locks &amp; Accessories. All rights reserved.</p>
+        <p class="site-footer__copy">© 2025 Deep Jagat Locks &amp; Accessories. All rights reserved.</p>
         <nav class="site-footer__legal" aria-label="Legal links">
           <a href="#">Privacy Policy</a>
           <a href="#">Terms of Service</a>
@@ -600,9 +607,16 @@
   </div><!-- .page-body -->
 
   <!-- =============================================
+     BACK TO TOP BUTTON
+     ============================================= -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <span class="material-symbols-outlined" style="font-size:22px;">keyboard_arrow_up</span>
+  </button>
+
+  <!-- =============================================
      FLOATING WHATSAPP FAB
      ============================================= -->
-  <a href="https://wa.me/916396472605" class="whatsapp-fab" aria-label="Contact us on WhatsApp" target="_blank"
+  <a href="https://wa.me/916396472605?text=Hi%20Deep%20Jagat%2C%20I%20have%20a%20query%20about%20your%20products.%20Could%20you%20please%20help%20me%3F" class="whatsapp-fab" aria-label="Contact us on WhatsApp" target="_blank"
     rel="noopener">
     <span class="material-symbols-outlined" style="font-size:26px;">chat</span>
   </a>
@@ -611,14 +625,16 @@
      MOBILE BOTTOM BAR
      ============================================= -->
   <div id="mobile-bottom-bar">
-    <a href="https://wa.me/916396472605" target="_blank" rel="noopener">
+    <a href="https://wa.me/916396472605?text=Hi%20Deep%20Jagat%2C%20I%20have%20a%20query%20about%20your%20products.%20Could%20you%20please%20help%20me%3F" target="_blank" rel="noopener">
       <span class="material-symbols-outlined" style="font-size:20px;">chat</span>
       Chat with us on WhatsApp
     </a>
   </div>
 
   <script>
-    // Mobile navigation toggle
+    // =============================================
+    // MOBILE NAVIGATION TOGGLE
+    // =============================================
     const navToggle = document.querySelector('.site-nav__toggle');
     const navLinks = document.querySelector('.site-nav__links');
     const navOverlay = document.createElement('div');
@@ -648,19 +664,161 @@
       });
     });
 
-    // Active nav link on scroll
-    const sections = document.querySelectorAll('section[id], div[id]');
-    const scrollLinks = document.querySelectorAll('.site-nav__links a');
-    window.addEventListener('scroll', () => {
-      let current = '';
-      sections.forEach(s => {
-        if (window.scrollY >= s.offsetTop - 80) current = s.id;
-      });
-      scrollLinks.forEach(a => {
-        a.classList.remove('active');
-        if (a.getAttribute('href') === 'index (3).html#' + current) a.classList.add('active');
-      });
-    });
+    // =============================================
+    // SCROLL-DRIVEN: Nav state, Progress bar, Active link, Back-to-top
+    // =============================================
+    (function() {
+      const siteNav = document.querySelector('.site-nav');
+      const scrollProgress = document.getElementById('scroll-progress');
+      const backToTop = document.getElementById('back-to-top');
+      const sections = document.querySelectorAll('section[id], div[id]');
+      const scrollLinks = document.querySelectorAll('.site-nav__links a');
+
+      function onScroll() {
+        const scrollY = window.scrollY;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const scrollPct = docHeight > 0 ? (scrollY / docHeight) * 100 : 0;
+
+        // Scroll progress bar
+        if (scrollProgress) {
+          scrollProgress.style.width = scrollPct + '%';
+        }
+
+        // Nav scroll state (add shadow + opacity on scroll)
+        if (siteNav) {
+          siteNav.classList.toggle('scrolled', scrollY > 40);
+        }
+
+        // Back to top visibility
+        if (backToTop) {
+          backToTop.classList.toggle('visible', scrollY > 500);
+        }
+
+        // Active nav link
+        let current = '';
+        sections.forEach(s => {
+          if (scrollY >= s.offsetTop - 100) current = s.id;
+        });
+        scrollLinks.forEach(a => {
+          a.classList.remove('active');
+          const href = a.getAttribute('href');
+          if (href === 'index (3).html#' + current || href === '#' + current) {
+            a.classList.add('active');
+          }
+        });
+      }
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll(); // initial state
+
+      // Back to top click
+      if (backToTop) {
+        backToTop.addEventListener('click', () => {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+    })();
+
+    // =============================================
+    // SCROLL REVEAL — IntersectionObserver
+    // =============================================
+    (function() {
+      const revealEls = document.querySelectorAll('.reveal, .reveal--left, .reveal--right, .reveal--scale');
+      if (!revealEls.length) return;
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target); // animate only once
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+      revealEls.forEach(el => observer.observe(el));
+    })();
+
+    // =============================================
+    // ANIMATED STAT COUNTERS
+    // =============================================
+    (function() {
+      const statNumbers = document.querySelectorAll('[data-count-to]');
+      if (!statNumbers.length) return;
+
+      let animated = false;
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting && !animated) {
+            animated = true;
+            statNumbers.forEach(el => {
+              const target = parseInt(el.getAttribute('data-count-to'), 10);
+              const duration = 1800;
+              const start = performance.now();
+
+              function step(now) {
+                const elapsed = now - start;
+                const progress = Math.min(elapsed / duration, 1);
+                // Ease-out cubic
+                const eased = 1 - Math.pow(1 - progress, 3);
+                el.textContent = Math.round(eased * target);
+                if (progress < 1) requestAnimationFrame(step);
+              }
+              requestAnimationFrame(step);
+            });
+            observer.disconnect();
+          }
+        });
+      }, { threshold: 0.3 });
+
+      // Observe the stats strip container
+      const strip = document.querySelector('.about-strip');
+      if (strip) observer.observe(strip);
+    })();
+
+    // =============================================
+    // TIMELINE SCROLL ANIMATION
+    // =============================================
+    (function() {
+      const timelineSection = document.querySelector('.timeline-section');
+      const timelineLine = document.querySelector('.timeline-line');
+      const timelineEntries = document.querySelectorAll('.timeline-entry');
+      if (!timelineSection || !timelineLine) return;
+
+      // Entry reveal observer
+      const entryObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in-view');
+            entryObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.25, rootMargin: '0px 0px -60px 0px' });
+
+      timelineEntries.forEach(entry => entryObserver.observe(entry));
+
+      // Timeline line progress
+      function updateTimelineProgress() {
+        const rect = timelineSection.getBoundingClientRect();
+        const sectionTop = rect.top;
+        const sectionHeight = rect.height;
+        const viewportHeight = window.innerHeight;
+
+        if (sectionTop >= viewportHeight) {
+          timelineLine.style.setProperty('--timeline-progress', '0%');
+        } else if (sectionTop + sectionHeight <= 0) {
+          timelineLine.style.setProperty('--timeline-progress', '100%');
+        } else {
+          const scrolled = viewportHeight - sectionTop;
+          const total = sectionHeight + viewportHeight;
+          const pct = Math.min(Math.max((scrolled / total) * 100, 0), 100);
+          timelineLine.style.setProperty('--timeline-progress', pct + '%');
+        }
+      }
+
+      window.addEventListener('scroll', updateTimelineProgress, { passive: true });
+      updateTimelineProgress();
+    })();
 
     // =============================================
     // FEATURED PRODUCTS — Load from products.json
@@ -679,27 +837,27 @@
         .then(r => r.json())
         .then(data => {
           const products = data.products || [];
-          // Pick 2 products from each category for diversity
           const cats = [...new Set(products.map(p => p.category))];
           let featured = [];
           cats.forEach(cat => {
             const catProducts = products.filter(p => p.category === cat);
             featured.push(...catProducts.slice(0, 2));
           });
-          featured = featured.slice(0, 8); // Max 8
+          featured = featured.slice(0, 8);
 
           const grid = document.getElementById('home-products');
           if (!grid) return;
 
           let html = '';
-          featured.forEach(p => {
+          featured.forEach((p, idx) => {
             const icon = ICONS[p.category] || '📦';
             const finishes = (p.finish_options || []).slice(0, 2);
             const moreCount = (p.finish_options || []).length - 2;
-            html += `<a href="catalogue.html" class="dyn-card" style="text-decoration:none;color:inherit;">
+            const delay = idx < 6 ? ` reveal-delay-${idx + 1}` : '';
+            html += `<a href="catalogue.html" class="dyn-card reveal${delay}" style="text-decoration:none;color:inherit;">
               <div class="dyn-card__img">
                 ${p.product_image
-                  ? `<img src="${p.product_image}" alt="${p.product_name}" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\'dyn-card__img-fallback\'>${icon}</div>'">`
+                  ? `<img src="${p.product_image}" alt="${p.product_name}" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\\'dyn-card__img-fallback\\'>${icon}</div>'">`
                   : `<div class="dyn-card__img-fallback">${icon}</div>`}
                 <span class="dyn-card__badge">${p.product_code}</span>
               </div>
@@ -715,6 +873,18 @@
             </a>`;
           });
           grid.innerHTML = html;
+
+          // Re-observe newly added reveal elements
+          const newReveals = grid.querySelectorAll('.reveal');
+          const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                revealObserver.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+          newReveals.forEach(el => revealObserver.observe(el));
         })
         .catch(() => {});
     })();
@@ -724,6 +894,7 @@
     // =============================================
     (function() {
       const form = document.getElementById('dealer-form');
+      const formCard = document.getElementById('dealer-form-card');
       if (!form) return;
       form.addEventListener('submit', function(e) {
         e.preventDefault();
@@ -733,6 +904,12 @@
         const phone = document.getElementById('dealer-phone').value.trim();
         const interest = document.getElementById('dealer-interest').value;
         const requirement = document.getElementById('dealer-requirement').value;
+
+        // Flash success animation on form card
+        if (formCard) {
+          formCard.classList.add('success');
+          setTimeout(() => formCard.classList.remove('success'), 1200);
+        }
 
         const waMsg = encodeURIComponent(
           `Hi Deep Jagat,\n\nI am interested in becoming a dealer/distributor.\n\n` +
@@ -746,8 +923,22 @@
         window.open(`https://wa.me/916396472605?text=${waMsg}`, '_blank');
       });
     })();
+
+    // =============================================
+    // BUTTON RIPPLE POSITION
+    // =============================================
+    document.querySelectorAll('.btn').forEach(btn => {
+      btn.addEventListener('mousedown', (e) => {
+        const rect = btn.getBoundingClientRect();
+        const x = ((e.clientX - rect.left) / rect.width * 100).toFixed(1);
+        const y = ((e.clientY - rect.top) / rect.height * 100).toFixed(1);
+        btn.style.setProperty('--ripple-x', x + '%');
+        btn.style.setProperty('--ripple-y', y + '%');
+      });
+    });
   </script>
 
 </body>
+
 
 </html>
