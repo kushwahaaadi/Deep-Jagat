@@ -2712,3 +2712,25 @@ ul { list-style: none; }
   animation: form-success-pulse 1s ease-out;
 }
 
+/* =========================================
+   LOGO IMAGE STYLES
+   ========================================= */
+.site-logo {
+  max-height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+.site-logo-footer {
+  max-height: 50px;
+  width: auto;
+  object-fit: contain;
+  margin-bottom: 12px;
+}
+
+.site-logo-large {
+  max-height: 80px;
+  width: auto;
+  object-fit: contain;
+  margin-bottom: 16px;
+}

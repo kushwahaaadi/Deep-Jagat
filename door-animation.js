@@ -1,319 +1,238 @@
 /* =============================================
-   DOOR ANIMATION — JavaScript
-   Premium luxury cinematic door opening
-   Uses GSAP for all animations
+   SCROLL-DRIVEN DOOR OPENING — JavaScript
+   Pure vanilla JS with requestAnimationFrame
+   Doors open smoothly as user scrolls down
    ============================================= */
 
 (function () {
   'use strict';
 
-  // ── Guard: Skip if animation already played this session ──
-  if (sessionStorage.getItem('doorAnimPlayed')) {
-    return;
-  }
-
-  // ── Guard: Skip for reduced motion preference ──
+  // ── Respect reduced motion ──
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    sessionStorage.setItem('doorAnimPlayed', '1');
     return;
   }
 
-  // ── Wait for GSAP to be available ──
-  function waitForGSAP(callback) {
-    if (typeof gsap !== 'undefined') {
-      callback();
-    } else {
-      var checkInterval = setInterval(function () {
-        if (typeof gsap !== 'undefined') {
-          clearInterval(checkInterval);
-          callback();
-        }
-      }, 50);
-    }
+  // ── Smooth easing ──
+  function easeOutQuart(t) {
+    return 1 - Math.pow(1 - t, 4);
+  }
+
+  // ── Clamp utility ──
+  function clamp(val, min, max) {
+    return Math.min(Math.max(val, min), max);
   }
 
   // ── Build the overlay DOM ──
-  function createOverlayDOM() {
-    var overlay = document.createElement('div');
-    overlay.className = 'door-overlay';
-    overlay.id = 'door-animation-overlay';
-    overlay.setAttribute('aria-hidden', 'true');
-    overlay.setAttribute('role', 'presentation');
+  function createOverlay() {
+    var el = document.createElement('div');
+    el.className = 'door-overlay';
+    el.id = 'door-overlay';
+    el.setAttribute('aria-hidden', 'true');
+    el.setAttribute('role', 'presentation');
 
-    overlay.innerHTML =
-      '<div class="door-backdrop"></div>' +
-      '<div class="door-light-rays"></div>' +
-      '<div class="door-light"></div>' +
-      '<div class="door-seam"></div>' +
-      '<div class="door-scene">' +
-        // LEFT door
-        '<div class="door-panel door-panel--left">' +
-          '<div class="door-surface"></div>' +
-          '<div class="door-edge"></div>' +
-          '<div class="door-edge-light"></div>' +
-          '<div class="door-handle-container">' +
-            '<div class="door-handle">' +
-              createHandleSVG(false) +
-              '<div class="door-handle-shine"></div>' +
-            '</div>' +
+    el.innerHTML =
+      '<div class="door-overlay__backdrop"></div>' +
+      '<div class="door-overlay__rays"></div>' +
+      '<div class="door-overlay__light"></div>' +
+      '<div class="door-overlay__seam"></div>' +
+      '<div class="door-overlay__floor"></div>' +
+      '<div class="door-overlay__scene">' +
+        // Left door
+        '<div class="door-overlay__panel door-overlay__panel--left">' +
+          '<div class="door-overlay__surface"></div>' +
+          '<div class="door-overlay__edge"></div>' +
+          '<div class="door-overlay__edge-glow"></div>' +
+          '<div class="door-overlay__handle-wrap">' +
+            '<div class="door-overlay__backplate"></div>' +
+            '<div class="door-overlay__handle"></div>' +
           '</div>' +
         '</div>' +
-        // RIGHT door
-        '<div class="door-panel door-panel--right">' +
-          '<div class="door-surface"></div>' +
-          '<div class="door-edge"></div>' +
-          '<div class="door-edge-light"></div>' +
-          '<div class="door-handle-container">' +
-            '<div class="door-handle">' +
-              createHandleSVG(true) +
-              '<div class="door-handle-shine"></div>' +
-            '</div>' +
+        // Right door
+        '<div class="door-overlay__panel door-overlay__panel--right">' +
+          '<div class="door-overlay__surface"></div>' +
+          '<div class="door-overlay__edge"></div>' +
+          '<div class="door-overlay__edge-glow"></div>' +
+          '<div class="door-overlay__handle-wrap">' +
+            '<div class="door-overlay__backplate"></div>' +
+            '<div class="door-overlay__handle"></div>' +
           '</div>' +
         '</div>' +
       '</div>' +
-      '<div class="door-brand">' +
-        '<div class="door-brand__name">Deep Jagat</div>' +
-        '<div class="door-brand__tagline">Premium Hardware</div>' +
+      // Brand mark
+      '<div class="door-overlay__brand">' +
+        '<img src="images/logo.png" alt="Deep Jagat" class="site-logo-large">' +
+      '</div>' +
+      // Scroll hint
+      '<div class="door-overlay__scroll-hint">' +
+        '<span class="door-overlay__scroll-text">Scroll to Enter</span>' +
+        '<span class="door-overlay__scroll-arrow"></span>' +
       '</div>';
 
-    return overlay;
+    return el;
   }
 
-  // ── Generate ornate brass handle SVG ──
-  function createHandleSVG(mirrored) {
-    var transform = mirrored ? ' transform="scale(-1,1)" transform-origin="center"' : '';
-    return '<svg viewBox="0 0 40 200" xmlns="http://www.w3.org/2000/svg"' + transform + '>' +
-      '<defs>' +
-        '<linearGradient id="brassGrad' + (mirrored ? 'R' : 'L') + '" x1="0" y1="0" x2="1" y2="1">' +
-          '<stop offset="0%" stop-color="#d4a84b"/>' +
-          '<stop offset="25%" stop-color="#c49a3c"/>' +
-          '<stop offset="50%" stop-color="#e8c66a"/>' +
-          '<stop offset="75%" stop-color="#b8892e"/>' +
-          '<stop offset="100%" stop-color="#a07828"/>' +
-        '</linearGradient>' +
-        '<linearGradient id="brassDark' + (mirrored ? 'R' : 'L') + '" x1="0" y1="0" x2="1" y2="0">' +
-          '<stop offset="0%" stop-color="#8a6420"/>' +
-          '<stop offset="50%" stop-color="#a07828"/>' +
-          '<stop offset="100%" stop-color="#6d5018"/>' +
-        '</linearGradient>' +
-      '</defs>' +
-      // Top finial
-      '<ellipse cx="20" cy="12" rx="6" ry="6" fill="url(#brassGrad' + (mirrored ? 'R' : 'L') + ')" stroke="#6d5018" stroke-width="0.5"/>' +
-      '<polygon points="16,12 20,4 24,12" fill="url(#brassGrad' + (mirrored ? 'R' : 'L') + ')" stroke="#6d5018" stroke-width="0.4"/>' +
-      // Top ornate cap
-      '<rect x="14" y="16" width="12" height="6" rx="2" fill="url(#brassGrad' + (mirrored ? 'R' : 'L') + ')" stroke="#6d5018" stroke-width="0.5"/>' +
-      '<rect x="16" y="22" width="8" height="4" rx="1" fill="url(#brassDark' + (mirrored ? 'R' : 'L') + ')"/>' +
-      // Upper decorative bulb
-      '<ellipse cx="20" cy="34" rx="8" ry="7" fill="url(#brassGrad' + (mirrored ? 'R' : 'L') + ')" stroke="#6d5018" stroke-width="0.5"/>' +
-      '<ellipse cx="20" cy="34" rx="5" ry="4" fill="url(#brassDark' + (mirrored ? 'R' : 'L') + ')" opacity="0.3"/>' +
-      // Neck
-      '<rect x="17" y="40" width="6" height="8" rx="1" fill="url(#brassGrad' + (mirrored ? 'R' : 'L') + ')"/>' +
-      // Backplate
-      '<rect x="12" y="48" width="16" height="104" rx="8" fill="url(#brassGrad' + (mirrored ? 'R' : 'L') + ')" stroke="#6d5018" stroke-width="0.8"/>' +
-      '<rect x="15" y="52" width="10" height="96" rx="5" fill="url(#brassDark' + (mirrored ? 'R' : 'L') + ')" opacity="0.15"/>' +
-      // Grip bars (horizontal ridges)
-      '<rect x="14" y="60" width="12" height="2" rx="1" fill="url(#brassDark' + (mirrored ? 'R' : 'L') + ')" opacity="0.25"/>' +
-      '<rect x="14" y="70" width="12" height="2" rx="1" fill="url(#brassDark' + (mirrored ? 'R' : 'L') + ')" opacity="0.25"/>' +
-      '<rect x="14" y="80" width="12" height="2" rx="1" fill="url(#brassDark' + (mirrored ? 'R' : 'L') + ')" opacity="0.25"/>' +
-      '<rect x="14" y="90" width="12" height="2" rx="1" fill="url(#brassDark' + (mirrored ? 'R' : 'L') + ')" opacity="0.25"/>' +
-      '<rect x="14" y="100" width="12" height="2" rx="1" fill="url(#brassDark' + (mirrored ? 'R' : 'L') + ')" opacity="0.25"/>' +
-      '<rect x="14" y="110" width="12" height="2" rx="1" fill="url(#brassDark' + (mirrored ? 'R' : 'L') + ')" opacity="0.25"/>' +
-      '<rect x="14" y="120" width="12" height="2" rx="1" fill="url(#brassDark' + (mirrored ? 'R' : 'L') + ')" opacity="0.25"/>' +
-      '<rect x="14" y="130" width="12" height="2" rx="1" fill="url(#brassDark' + (mirrored ? 'R' : 'L') + ')" opacity="0.25"/>' +
-      '<rect x="14" y="140" width="12" height="2" rx="1" fill="url(#brassDark' + (mirrored ? 'R' : 'L') + ')" opacity="0.25"/>' +
-      // Lower neck
-      '<rect x="17" y="152" width="6" height="8" rx="1" fill="url(#brassGrad' + (mirrored ? 'R' : 'L') + ')"/>' +
-      // Lower decorative bulb
-      '<ellipse cx="20" cy="167" rx="8" ry="7" fill="url(#brassGrad' + (mirrored ? 'R' : 'L') + ')" stroke="#6d5018" stroke-width="0.5"/>' +
-      '<ellipse cx="20" cy="167" rx="5" ry="4" fill="url(#brassDark' + (mirrored ? 'R' : 'L') + ')" opacity="0.3"/>' +
-      // Bottom cap
-      '<rect x="16" y="174" width="8" height="4" rx="1" fill="url(#brassDark' + (mirrored ? 'R' : 'L') + ')"/>' +
-      '<rect x="14" y="178" width="12" height="6" rx="2" fill="url(#brassGrad' + (mirrored ? 'R' : 'L') + ')" stroke="#6d5018" stroke-width="0.5"/>' +
-      // Bottom finial
-      '<ellipse cx="20" cy="190" rx="6" ry="6" fill="url(#brassGrad' + (mirrored ? 'R' : 'L') + ')" stroke="#6d5018" stroke-width="0.5"/>' +
-      '<polygon points="16,190 20,198 24,190" fill="url(#brassGrad' + (mirrored ? 'R' : 'L') + ')" stroke="#6d5018" stroke-width="0.4"/>' +
-    '</svg>';
-  }
-
-  // ── Run the cinematic animation sequence ──
-  function runAnimation(overlay) {
-    var leftDoor = overlay.querySelector('.door-panel--left');
-    var rightDoor = overlay.querySelector('.door-panel--right');
-    var leftHandle = leftDoor.querySelector('.door-handle-container');
-    var rightHandle = rightDoor.querySelector('.door-handle-container');
-    var leftShine = leftDoor.querySelector('.door-handle-shine');
-    var rightShine = rightDoor.querySelector('.door-handle-shine');
-    var doorLight = overlay.querySelector('.door-light');
-    var doorLightRays = overlay.querySelector('.door-light-rays');
-    var leftEdgeLight = leftDoor.querySelector('.door-edge-light');
-    var rightEdgeLight = rightDoor.querySelector('.door-edge-light');
-    var doorScene = overlay.querySelector('.door-scene');
-    var doorBrand = overlay.querySelector('.door-brand');
-    var doorSeam = overlay.querySelector('.door-seam');
-    var doorBackdrop = overlay.querySelector('.door-backdrop');
-
-    // Master timeline
-    var tl = gsap.timeline({
-      onComplete: function () {
-        // Cleanup: remove overlay from DOM
-        if (overlay.parentNode) {
-          overlay.parentNode.removeChild(overlay);
-        }
-        document.body.classList.remove('door-animation-active');
-        // Mark as played
-        sessionStorage.setItem('doorAnimPlayed', '1');
-      }
-    });
-
-    // ── Phase 1: Brief pause with closed doors (0.4s) ──
-    tl.to({}, { duration: 0.4 });
-
-    // ── Phase 2: Handle interaction (0.3s) ──
-    // Handles rotate slightly inward as if being pulled
-    tl.to(leftHandle, {
-      rotateZ: -8,
-      duration: 0.15,
-      ease: 'power2.in'
-    }, '+=0');
-
-    tl.to(rightHandle, {
-      rotateZ: 8,
-      duration: 0.15,
-      ease: 'power2.in'
-    }, '<');
-
-    // Metallic shine sweeps across handles
-    tl.to(leftShine, {
-      opacity: 0.8,
-      y: '-100%',
-      duration: 0.25,
-      ease: 'power1.inOut'
-    }, '<');
-
-    tl.to(rightShine, {
-      opacity: 0.8,
-      y: '-100%',
-      duration: 0.25,
-      ease: 'power1.inOut'
-    }, '<');
-
-    // Shine fades
-    tl.to([leftShine, rightShine], {
-      opacity: 0,
-      duration: 0.1
-    });
-
-    // Handle settles back
-    tl.to([leftHandle, rightHandle], {
-      rotateZ: 0,
-      duration: 0.12,
-      ease: 'power2.out'
-    }, '-=0.05');
-
-    // ── Phase 3: Doors open with 3D perspective (2s) ──
-    // The doors rotate outward from their outer hinges
-    tl.to(leftDoor, {
-      rotateY: -110,
-      duration: 2.2,
-      ease: 'power3.inOut'
-    }, '+=0.05');
-
-    tl.to(rightDoor, {
-      rotateY: 110,
-      duration: 2.2,
-      ease: 'power3.inOut'
-    }, '<');
-
-    // Brand text fades as doors start opening
-    tl.to(doorBrand, {
-      opacity: 0,
-      duration: 0.5,
-      ease: 'power2.in'
-    }, '<');
-
-    // Center seam fades
-    tl.to(doorSeam, {
-      opacity: 0,
-      duration: 0.3,
-      ease: 'none'
-    }, '<');
-
-    // ── Phase 4: Interior golden light (synced with door opening) ──
-    tl.to(doorLight, {
-      width: '100vw',
-      opacity: 1,
-      duration: 1.8,
-      ease: 'power2.out'
-    }, '<+=0.15');
-
-    tl.to(doorLightRays, {
-      opacity: 0.6,
-      duration: 1.4,
-      ease: 'power2.out'
-    }, '<');
-
-    // Edge glow on inner door edges
-    tl.to([leftEdgeLight, rightEdgeLight], {
-      opacity: 1,
-      duration: 0.8,
-      ease: 'power2.out'
-    }, '<+=0.1');
-
-    // ── Phase 5: Camera push-in (subtle zoom forward) ──
-    tl.to(doorScene, {
-      scale: 1.06,
-      duration: 2.2,
-      ease: 'power2.inOut'
-    }, '<-=0.1');
-
-    // ── Phase 6: Fade out the entire overlay ──
-    tl.to(overlay, {
-      opacity: 0,
-      duration: 0.6,
-      ease: 'power2.inOut'
-    }, '-=0.5');
-
-    // Also fade the backdrop
-    tl.to(doorBackdrop, {
-      opacity: 0,
-      duration: 0.5,
-      ease: 'power2.in'
-    }, '<');
-
-    // Fade the light effects out
-    tl.to([doorLight, doorLightRays], {
-      opacity: 0,
-      duration: 0.4,
-      ease: 'power2.in'
-    }, '<');
+  // ── Create the scroll spacer ──
+  function createSpacer() {
+    var spacer = document.createElement('div');
+    spacer.className = 'door-scroll-spacer';
+    spacer.id = 'door-scroll-spacer';
+    spacer.setAttribute('aria-hidden', 'true');
+    return spacer;
   }
 
   // ── Initialize ──
   function init() {
-    // Lock scrolling
-    document.body.classList.add('door-animation-active');
+    // Create & inject elements
+    var overlay = createOverlay();
+    var spacer = createSpacer();
 
-    // Create and insert overlay
-    var overlay = createOverlayDOM();
+    // The spacer goes as the very first child of body
+    // The overlay is fixed, so it goes into body directly
+    document.body.insertBefore(spacer, document.body.firstChild);
     document.body.appendChild(overlay);
+    document.documentElement.classList.add('door-scroll-active');
 
-    // Wait for the door texture image to load, then start animation
-    var img = new Image();
-    img.onload = function () {
-      waitForGSAP(function () {
-        runAnimation(overlay);
-      });
-    };
-    img.onerror = function () {
-      // If image fails to load, still run animation (CSS bg may have loaded)
-      waitForGSAP(function () {
-        runAnimation(overlay);
-      });
-    };
-    img.src = 'images/door_texture.png';
+    // Grab elements for animation
+    var leftPanel = overlay.querySelector('.door-overlay__panel--left');
+    var rightPanel = overlay.querySelector('.door-overlay__panel--right');
+    var light = overlay.querySelector('.door-overlay__light');
+    var rays = overlay.querySelector('.door-overlay__rays');
+    var seam = overlay.querySelector('.door-overlay__seam');
+    var backdrop = overlay.querySelector('.door-overlay__backdrop');
+    var brand = overlay.querySelector('.door-overlay__brand');
+    var scrollHint = overlay.querySelector('.door-overlay__scroll-hint');
+    var leftGlow = leftPanel.querySelector('.door-overlay__edge-glow');
+    var rightGlow = rightPanel.querySelector('.door-overlay__edge-glow');
+    var scene = overlay.querySelector('.door-overlay__scene');
+
+    // Animation constants
+    var MAX_DOOR_ANGLE = 110;
+    var MAX_LIGHT_VW = 120;
+    var MAX_SCENE_SCALE = 1.1;
+    var completed = false;
+
+    // Smoothed value for interpolation (lerp for buttery feel)
+    var currentProgress = 0;
+    var targetProgress = 0;
+    var rafId = null;
+
+    // ── Read scroll progress from spacer ──
+    function getScrollProgress() {
+      var spacerRect = spacer.getBoundingClientRect();
+      var spacerHeight = spacer.offsetHeight;
+      var viewH = window.innerHeight;
+
+      // Progress is 0 when spacer top is at viewport top,
+      // and 1 when spacer bottom reaches viewport bottom
+      var scrolled = -spacerRect.top;
+      var totalScroll = spacerHeight - viewH;
+
+      if (totalScroll <= 0) return 0;
+      return clamp(scrolled / totalScroll, 0, 1);
+    }
+
+    // ── Apply visual state for a given progress (0→1) ──
+    function applyState(p) {
+      // Eased progress for door angle (smoother feel)
+      var easedDoor = easeOutQuart(p);
+
+      // Door rotation
+      var angle = easedDoor * MAX_DOOR_ANGLE;
+      leftPanel.style.transform = 'rotateY(' + (-angle) + 'deg)';
+      rightPanel.style.transform = 'rotateY(' + angle + 'deg)';
+
+      // Golden light expands from center
+      var lightWidth = easedDoor * MAX_LIGHT_VW;
+      light.style.width = lightWidth + 'vw';
+      light.style.opacity = clamp(easedDoor * 1.8, 0, 1);
+
+      // Volumetric rays
+      rays.style.opacity = clamp(easedDoor * 0.7, 0, 0.5);
+
+      // Edge glow
+      var glow = clamp(easedDoor * 2.5, 0, 1);
+      leftGlow.style.opacity = glow;
+      rightGlow.style.opacity = glow;
+
+      // Seam fades quickly
+      seam.style.opacity = clamp(1 - p * 5, 0, 1);
+
+      // Brand fades out in the first 30% of scroll
+      var brandOpacity = clamp(1 - p * 3.5, 0, 1);
+      var brandScale = 1 - (p * 0.15);
+      brand.style.opacity = brandOpacity;
+      brand.style.transform = 'translate(-50%, -50%) scale(' + brandScale + ')';
+
+      // Scroll hint fades out even faster
+      scrollHint.style.opacity = clamp(1 - p * 6, 0, 1);
+
+      // Subtle camera push-in
+      var scaleVal = 1 + easedDoor * (MAX_SCENE_SCALE - 1);
+      scene.style.transform = 'scale(' + scaleVal + ')';
+
+      // Backdrop fades in last 20%
+      if (p > 0.8) {
+        var fadeProgress = (p - 0.8) / 0.2;
+        overlay.style.opacity = 1 - fadeProgress;
+      } else {
+        overlay.style.opacity = 1;
+      }
+    }
+
+    // ── Render loop with linear interpolation for smooth feel ──
+    function renderLoop() {
+      // Lerp current toward target (0.1 = smooth, 0.15 = responsive)
+      currentProgress += (targetProgress - currentProgress) * 0.12;
+
+      // Snap if very close
+      if (Math.abs(currentProgress - targetProgress) < 0.001) {
+        currentProgress = targetProgress;
+      }
+
+      applyState(currentProgress);
+
+      // Check completion
+      if (currentProgress >= 0.995 && !completed) {
+        completed = true;
+        cleanup();
+        return;
+      }
+
+      rafId = requestAnimationFrame(renderLoop);
+    }
+
+    // ── Scroll handler (passive, just sets target) ──
+    function onScroll() {
+      targetProgress = getScrollProgress();
+    }
+
+    // ── Cleanup after animation completes ──
+    function cleanup() {
+      window.removeEventListener('scroll', onScroll);
+      if (rafId) cancelAnimationFrame(rafId);
+
+      // Smooth remove: wait for final fade then destroy
+      overlay.style.transition = 'opacity 0.4s ease';
+      overlay.style.opacity = '0';
+
+      setTimeout(function () {
+        if (overlay.parentNode) overlay.parentNode.removeChild(overlay);
+        if (spacer.parentNode) spacer.parentNode.removeChild(spacer);
+        document.documentElement.classList.remove('door-scroll-active');
+        // Scroll to actual content top
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      }, 450);
+    }
+
+    // ── Start ──
+    window.addEventListener('scroll', onScroll, { passive: true });
+    rafId = requestAnimationFrame(renderLoop);
+
+    // Initial state (scroll may already be > 0 on reload)
+    onScroll();
   }
 
-  // ── Kick off when DOM is ready ──
+  // ── Kick off when DOM ready ──
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', init);
   } else {
