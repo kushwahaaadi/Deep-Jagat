@@ -32,8 +32,6 @@
 
     el.innerHTML =
       '<div class="door-overlay__backdrop"></div>' +
-      '<div class="door-overlay__rays"></div>' +
-      '<div class="door-overlay__light"></div>' +
       '<div class="door-overlay__seam"></div>' +
       '<div class="door-overlay__scene">' +
         // Left door
@@ -97,8 +95,6 @@
     // Grab elements for animation
     var leftPanel = overlay.querySelector('.door-overlay__panel--left');
     var rightPanel = overlay.querySelector('.door-overlay__panel--right');
-    var light = overlay.querySelector('.door-overlay__light');
-    var rays = overlay.querySelector('.door-overlay__rays');
     var seam = overlay.querySelector('.door-overlay__seam');
     var backdrop = overlay.querySelector('.door-overlay__backdrop');
     var brand = overlay.querySelector('.door-overlay__brand');
@@ -109,7 +105,6 @@
 
     // Animation constants
     var MAX_DOOR_ANGLE = 110;
-    var MAX_LIGHT_VW = 120;
     var MAX_SCENE_SCALE = 1.1;
     var completed = false;
 
@@ -149,12 +144,6 @@
       var angle = easedDoor * MAX_DOOR_ANGLE;
       leftPanel.style.transform = 'rotateY(' + (-angle) + 'deg)';
       rightPanel.style.transform = 'rotateY(' + angle + 'deg)';
-
-      var lightWidth = easedDoor * MAX_LIGHT_VW;
-      light.style.width = lightWidth + 'vw';
-      light.style.opacity = 0; // Removed white light fade
-
-      rays.style.opacity = 0; // Removed rays fade
 
       var glow = clamp(easedDoor * 2.5, 0, 1);
       leftGlow.style.opacity = glow;
