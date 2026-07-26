@@ -138,7 +138,7 @@
       var touchY = e.touches[0].clientY;
       var delta = touchStartY - touchY;
       touchStartY = touchY;
-      targetProgress += delta / 1000;
+      targetProgress += delta / 350; // Increased touch sensitivity for mobile
       targetProgress = clamp(targetProgress, 0, 1);
     }
 
@@ -152,9 +152,9 @@
 
       var lightWidth = easedDoor * MAX_LIGHT_VW;
       light.style.width = lightWidth + 'vw';
-      light.style.opacity = clamp(easedDoor * 1.8, 0, 1);
+      light.style.opacity = 0; // Removed white light fade
 
-      rays.style.opacity = clamp(easedDoor * 0.7, 0, 0.5);
+      rays.style.opacity = 0; // Removed rays fade
 
       var glow = clamp(easedDoor * 2.5, 0, 1);
       leftGlow.style.opacity = glow;
