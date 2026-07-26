@@ -35,7 +35,6 @@
       '<div class="door-overlay__rays"></div>' +
       '<div class="door-overlay__light"></div>' +
       '<div class="door-overlay__seam"></div>' +
-      '<div class="door-overlay__floor"></div>' +
       '<div class="door-overlay__scene">' +
         // Left door
         '<div class="door-overlay__panel door-overlay__panel--left">' +
@@ -43,8 +42,7 @@
           '<div class="door-overlay__edge"></div>' +
           '<div class="door-overlay__edge-glow"></div>' +
           '<div class="door-overlay__handle-wrap">' +
-            '<div class="door-overlay__backplate"></div>' +
-            '<div class="door-overlay__handle"></div>' +
+            '<img class="door-overlay__product-handle" src="door handle for animation.png" alt="Door Handle">' +
           '</div>' +
         '</div>' +
         // Right door
@@ -53,44 +51,48 @@
           '<div class="door-overlay__edge"></div>' +
           '<div class="door-overlay__edge-glow"></div>' +
           '<div class="door-overlay__handle-wrap">' +
-            '<div class="door-overlay__backplate"></div>' +
-            '<div class="door-overlay__handle"></div>' +
+            '<img class="door-overlay__product-handle" src="door handle for animation.png" alt="Door Handle">' +
           '</div>' +
         '</div>' +
       '</div>' +
       // Brand mark
       '<div class="door-overlay__brand">' +
-        '<img src="images/logo.png" alt="Deep Jagat" class="site-logo-large">' +
+        '<div class="door-overlay__brand-inner">' +
+          '<svg class="door-overlay__svg-logo" viewBox="0 0 460 90" xmlns="http://www.w3.org/2000/svg">' +
+            '<defs>' +
+              '<linearGradient id="luxuryGold" x1="0%" y1="0%" x2="100%" y2="100%">' +
+                '<stop offset="0%" stop-color="#E8C66A" />' +
+                '<stop offset="30%" stop-color="#FDF1B0" />' +
+                '<stop offset="70%" stop-color="#C49A3C" />' +
+                '<stop offset="100%" stop-color="#8A6420" />' +
+              '</linearGradient>' +
+              '<filter id="logo-shadow" x="-20%" y="-20%" width="140%" height="140%">' +
+                '<feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#000000" flood-opacity="0.9"/>' +
+              '</filter>' +
+            '</defs>' +
+            '<text x="50%" y="55%" text-anchor="middle" dominant-baseline="middle" font-family="\'Hanken Grotesk\', sans-serif" font-weight="700" font-size="46" letter-spacing="16" fill="url(#luxuryGold)" filter="url(#logo-shadow)">DEEP JAGAT</text>' +
+          '</svg>' +
+          '<div class="door-overlay__tagline">PREMIUM LOCKS & ARCHITECTURAL HARDWARE</div>' +
+        '</div>' +
       '</div>' +
       // Scroll hint
       '<div class="door-overlay__scroll-hint">' +
-        '<span class="door-overlay__scroll-text">Scroll to Enter</span>' +
-        '<span class="door-overlay__scroll-arrow"></span>' +
+        '<div class="door-overlay__scroll-pulse">↓</div>' +
+        '<span class="door-overlay__scroll-text">SCROLL TO ENTER</span>' +
       '</div>';
 
     return el;
-  }
-
-  // ── Create the scroll spacer ──
-  function createSpacer() {
-    var spacer = document.createElement('div');
-    spacer.className = 'door-scroll-spacer';
-    spacer.id = 'door-scroll-spacer';
-    spacer.setAttribute('aria-hidden', 'true');
-    return spacer;
   }
 
   // ── Initialize ──
   function init() {
     // Create & inject elements
     var overlay = createOverlay();
-    var spacer = createSpacer();
 
-    // The spacer goes as the very first child of body
     // The overlay is fixed, so it goes into body directly
-    document.body.insertBefore(spacer, document.body.firstChild);
     document.body.appendChild(overlay);
     document.documentElement.classList.add('door-scroll-active');
+    document.body.classList.add('door-scroll-active');
 
     // Grab elements for animation
     var leftPanel = overlay.querySelector('.door-overlay__panel--left');
@@ -116,61 +118,68 @@
     var targetProgress = 0;
     var rafId = null;
 
-    // ── Read scroll progress from spacer ──
-    function getScrollProgress() {
-      var spacerRect = spacer.getBoundingClientRect();
-      var spacerHeight = spacer.offsetHeight;
-      var viewH = window.innerHeight;
-
-      // Progress is 0 when spacer top is at viewport top,
-      // and 1 when spacer bottom reaches viewport bottom
-      var scrolled = -spacerRect.top;
-      var totalScroll = spacerHeight - viewH;
-
-      if (totalScroll <= 0) return 0;
-      return clamp(scrolled / totalScroll, 0, 1);
+    // ── Virtual Scroll (Wheel & Touch) ──
+    var touchStartY = 0;
+    
+    function onWheel(e) {
+      if (completed) return;
+      e.preventDefault();
+      targetProgress += e.deltaY / 1000;
+      targetProgress = clamp(targetProgress, 0, 1);
+    }
+    
+    function onTouchStart(e) {
+      if (completed) return;
+      touchStartY = e.touches[0].clientY;
+    }
+    
+    function onTouchMove(e) {
+      if (completed) return;
+      var touchY = e.touches[0].clientY;
+      var delta = touchStartY - touchY;
+      touchStartY = touchY;
+      targetProgress += delta / 1000;
+      targetProgress = clamp(targetProgress, 0, 1);
     }
 
     // ── Apply visual state for a given progress (0→1) ──
     function applyState(p) {
-      // Eased progress for door angle (smoother feel)
       var easedDoor = easeOutQuart(p);
 
-      // Door rotation
       var angle = easedDoor * MAX_DOOR_ANGLE;
       leftPanel.style.transform = 'rotateY(' + (-angle) + 'deg)';
       rightPanel.style.transform = 'rotateY(' + angle + 'deg)';
 
-      // Golden light expands from center
       var lightWidth = easedDoor * MAX_LIGHT_VW;
       light.style.width = lightWidth + 'vw';
       light.style.opacity = clamp(easedDoor * 1.8, 0, 1);
 
-      // Volumetric rays
       rays.style.opacity = clamp(easedDoor * 0.7, 0, 0.5);
 
-      // Edge glow
       var glow = clamp(easedDoor * 2.5, 0, 1);
       leftGlow.style.opacity = glow;
       rightGlow.style.opacity = glow;
 
-      // Seam fades quickly
       seam.style.opacity = clamp(1 - p * 5, 0, 1);
 
-      // Brand fades out in the first 30% of scroll
       var brandOpacity = clamp(1 - p * 3.5, 0, 1);
       var brandScale = 1 - (p * 0.15);
+      
+      if (p > 0) {
+        brand.style.animation = 'none';
+        scrollHint.style.animation = 'none';
+      }
+      
       brand.style.opacity = brandOpacity;
       brand.style.transform = 'translate(-50%, -50%) scale(' + brandScale + ')';
 
-      // Scroll hint fades out even faster
       scrollHint.style.opacity = clamp(1 - p * 6, 0, 1);
 
-      // Subtle camera push-in
       var scaleVal = 1 + easedDoor * (MAX_SCENE_SCALE - 1);
       scene.style.transform = 'scale(' + scaleVal + ')';
+      
+      backdrop.style.opacity = clamp(1 - easedDoor * 1.5, 0, 1);
 
-      // Backdrop fades in last 20%
       if (p > 0.8) {
         var fadeProgress = (p - 0.8) / 0.2;
         overlay.style.opacity = 1 - fadeProgress;
@@ -181,17 +190,14 @@
 
     // ── Render loop with linear interpolation for smooth feel ──
     function renderLoop() {
-      // Lerp current toward target (0.1 = smooth, 0.15 = responsive)
       currentProgress += (targetProgress - currentProgress) * 0.12;
 
-      // Snap if very close
       if (Math.abs(currentProgress - targetProgress) < 0.001) {
         currentProgress = targetProgress;
       }
 
       applyState(currentProgress);
 
-      // Check completion
       if (currentProgress >= 0.995 && !completed) {
         completed = true;
         cleanup();
@@ -201,14 +207,12 @@
       rafId = requestAnimationFrame(renderLoop);
     }
 
-    // ── Scroll handler (passive, just sets target) ──
-    function onScroll() {
-      targetProgress = getScrollProgress();
-    }
-
     // ── Cleanup after animation completes ──
     function cleanup() {
-      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('wheel', onWheel, { passive: false });
+      window.removeEventListener('touchstart', onTouchStart, { passive: false });
+      window.removeEventListener('touchmove', onTouchMove, { passive: false });
+      
       if (rafId) cancelAnimationFrame(rafId);
 
       // Smooth remove: wait for final fade then destroy
@@ -217,19 +221,20 @@
 
       setTimeout(function () {
         if (overlay.parentNode) overlay.parentNode.removeChild(overlay);
-        if (spacer.parentNode) spacer.parentNode.removeChild(spacer);
         document.documentElement.classList.remove('door-scroll-active');
-        // Scroll to actual content top
+        document.body.classList.remove('door-scroll-active');
+        // Ensure we are exactly at the top
         window.scrollTo({ top: 0, behavior: 'instant' });
       }, 450);
     }
 
     // ── Start ──
-    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('wheel', onWheel, { passive: false });
+    window.addEventListener('touchstart', onTouchStart, { passive: false });
+    window.addEventListener('touchmove', onTouchMove, { passive: false });
+    
     rafId = requestAnimationFrame(renderLoop);
 
-    // Initial state (scroll may already be > 0 on reload)
-    onScroll();
   }
 
   // ── Kick off when DOM ready ──

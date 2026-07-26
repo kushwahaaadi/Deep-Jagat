@@ -4,15 +4,10 @@
    ============================================= */
 
 /* ── Lock body during door phase ── */
-html.door-scroll-active {
-  overflow-x: hidden;
-}
-
-/* ── Spacer to give scroll room for the animation ── */
-.door-scroll-spacer {
-  height: 200vh;
-  position: relative;
-  z-index: 0;
+html.door-scroll-active,
+html.door-scroll-active body {
+  overflow: hidden !important;
+  height: 100vh;
 }
 
 /* ── Fixed overlay that stays pinned while user scrolls ── */
@@ -25,12 +20,15 @@ html.door-scroll-active {
   will-change: opacity;
 }
 
-/* ── Dark cinematic backdrop ── */
+/* ── Backdrop (Frosted Glass Reveal) ── */
 .door-overlay__backdrop {
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse at center, #0d0907 0%, #000 100%);
-  z-index: 0;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  z-index: 1;
+  pointer-events: none;
   will-change: opacity;
 }
 
@@ -42,7 +40,7 @@ html.door-scroll-active {
   perspective: 2200px;
   perspective-origin: 50% 50%;
   transform-style: preserve-3d;
-  z-index: 1;
+  z-index: 100;
   will-change: transform;
 }
 
@@ -64,65 +62,44 @@ html.door-scroll-active {
   transform-origin: right center;
 }
 
-/* ── Door Surface — Rich walnut wood grain (pure CSS) ── */
+/* ── Door Surface — Modern Matte Navy Blue (pure CSS + SVG noise) ── */
 .door-overlay__surface {
   position: absolute;
   inset: 0;
-  background:
-    /* Fine vertical grain */
-    repeating-linear-gradient(
-      90deg,
-      transparent 0px, transparent 20px,
-      rgba(60, 35, 15, 0.07) 20px, rgba(60, 35, 15, 0.07) 21px
-    ),
-    /* Wider horizontal bands */
-    repeating-linear-gradient(
-      0deg,
-      transparent 0px, transparent 90px,
-      rgba(80, 50, 20, 0.05) 90px, rgba(80, 50, 20, 0.05) 91px
-    ),
-    /* Base walnut gradient */
-    linear-gradient(180deg,
-      #241610 0%, #3a2215 12%, #4a2e1a 28%, #3d2618 45%,
-      #4a2e1a 58%, #3a2215 75%, #2e1c10 88%, #1e1008 100%
-    );
+  background-color: #03142d;
+  background-image: 
+    linear-gradient(135deg, rgba(255,255,255,0.03) 0%, rgba(0,0,0,0.4) 100%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
   box-shadow:
-    inset -3px 0 25px rgba(0, 0, 0, 0.4),
-    inset 0 0 90px rgba(0, 0, 0, 0.25);
+    inset -5px 0 35px rgba(0, 0, 0, 0.7),
+    inset 0 0 120px rgba(0, 0, 0, 0.5);
 }
 
 .door-overlay__panel--right .door-overlay__surface {
   box-shadow:
-    inset 3px 0 25px rgba(0, 0, 0, 0.4),
-    inset 0 0 90px rgba(0, 0, 0, 0.25);
+    inset 5px 0 35px rgba(0, 0, 0, 0.7),
+    inset 0 0 120px rgba(0, 0, 0, 0.5);
 }
 
-/* Carved panel inset */
+/* Modern minimalist vertical grooves */
 .door-overlay__surface::before {
   content: '';
   position: absolute;
-  top: 6%;
-  bottom: 6%;
-  left: 10%;
-  right: 10%;
-  border: 2px solid rgba(120, 75, 35, 0.18);
-  border-radius: 4px;
-  box-shadow:
-    inset 0 0 25px rgba(0, 0, 0, 0.18),
-    0 0 12px rgba(0, 0, 0, 0.1);
+  top: 0; bottom: 0; left: 15%; width: 2px;
+  background: rgba(0, 0, 0, 0.5);
+  box-shadow: 1px 0 1px rgba(255, 255, 255, 0.05);
+  border: none;
+  border-radius: 0;
 }
 
-/* Inner panel carving */
 .door-overlay__surface::after {
   content: '';
   position: absolute;
-  top: 12%;
-  bottom: 12%;
-  left: 16%;
-  right: 16%;
-  border: 1px solid rgba(120, 75, 35, 0.1);
-  border-radius: 2px;
-  box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.12);
+  top: 0; bottom: 0; left: 30%; width: 2px;
+  background: rgba(0, 0, 0, 0.5);
+  box-shadow: 1px 0 1px rgba(255, 255, 255, 0.05);
+  border: none;
+  border-radius: 0;
 }
 
 /* ── Door Edge (visible during rotation) ── */
@@ -139,77 +116,45 @@ html.door-scroll-active {
   right: 0;
   transform: rotateY(90deg) translateZ(0);
   transform-origin: right center;
-  background: linear-gradient(90deg, #3a2818 0%, #5a3f2a 35%, #4a3420 65%, #2e1d10 100%);
-  box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.55);
+  background: linear-gradient(90deg, #00153d 0%, #002c75 35%, #00225e 65%, #000f29 100%);
+  box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.6);
 }
 
 .door-overlay__panel--right .door-overlay__edge {
   left: 0;
   transform: rotateY(-90deg) translateZ(0);
   transform-origin: left center;
-  background: linear-gradient(90deg, #2e1d10 0%, #4a3420 35%, #5a3f2a 65%, #3a2818 100%);
-  box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.55);
+  background: linear-gradient(90deg, #000f29 0%, #00225e 35%, #002c75 65%, #00153d 100%);
+  box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.6);
 }
 
-/* ── Brass Handles ── */
+/* ── Custom Transparent PNG Handle ── */
 .door-overlay__handle-wrap {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
   z-index: 5;
+  height: 25vh;
+  min-height: 180px;
+  max-height: 320px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .door-overlay__panel--left .door-overlay__handle-wrap {
-  right: 10%;
+  right: 12%;
 }
 
 .door-overlay__panel--right .door-overlay__handle-wrap {
-  left: 10%;
+  left: 12%;
 }
 
-.door-overlay__handle {
-  width: 14px;
-  height: 120px;
-  background: linear-gradient(180deg, #d4a84b, #c49a3c, #e8c66a, #b8892e, #a07828);
-  border-radius: 7px;
-  position: relative;
-  box-shadow:
-    2px 2px 10px rgba(0, 0, 0, 0.55),
-    inset 0 1px 0 rgba(255, 220, 130, 0.5),
-    inset 0 -1px 0 rgba(80, 50, 10, 0.3);
-}
-
-/* Handle caps */
-.door-overlay__handle::before,
-.door-overlay__handle::after {
-  content: '';
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
-  background: radial-gradient(ellipse at 35% 35%, #e8c66a, #b8892e, #8a6420);
-  box-shadow:
-    1px 2px 6px rgba(0, 0, 0, 0.5),
-    inset 0 1px 2px rgba(255, 220, 130, 0.6);
-}
-.door-overlay__handle::before { top: -11px; }
-.door-overlay__handle::after { bottom: -11px; }
-
-/* Handle backplate */
-.door-overlay__backplate {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 30px;
-  height: 160px;
-  left: -8px;
-  background: linear-gradient(180deg, #c49a3c, #a07828, #8a6420, #a07828, #c49a3c);
-  border-radius: 15px;
-  z-index: -1;
-  box-shadow: 0 0 12px rgba(0, 0, 0, 0.4);
-  opacity: 0.35;
+.door-overlay__product-handle {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(4px 10px 25px rgba(0, 0, 0, 0.9));
 }
 
 /* ── Center Seam ── */
@@ -221,7 +166,7 @@ html.door-scroll-active {
   width: 1px;
   height: 100%;
   background: rgba(0, 0, 0, 0.6);
-  z-index: 3;
+  z-index: 101;
   will-change: opacity;
 }
 
@@ -275,127 +220,6 @@ html.door-scroll-active {
   will-change: opacity;
 }
 
-/* ── Prismatic Light Refraction — rainbow edge on the light beam ── */
-.door-overlay__prism {
-  position: absolute;
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 0;
-  height: 100%;
-  opacity: 0;
-  z-index: 2;
-  pointer-events: none;
-  will-change: width, opacity;
-  overflow: hidden;
-}
-
-.door-overlay__prism::before,
-.door-overlay__prism::after {
-  content: '';
-  position: absolute;
-  top: 0;
-  height: 100%;
-  width: 6px;
-  background: linear-gradient(
-    180deg,
-    transparent 5%,
-    rgba(255, 80, 80, 0.12) 15%,
-    rgba(255, 160, 50, 0.10) 25%,
-    rgba(255, 240, 80, 0.10) 35%,
-    rgba(80, 255, 120, 0.10) 48%,
-    rgba(80, 180, 255, 0.12) 60%,
-    rgba(120, 80, 255, 0.10) 72%,
-    rgba(200, 80, 255, 0.08) 85%,
-    transparent 95%
-  );
-  filter: blur(2px);
-}
-
-.door-overlay__prism::before { left: 0; }
-.door-overlay__prism::after { right: 0; }
-
-/* ── Floating Dust Motes — particles drifting in the light ── */
-.door-overlay__particles {
-  position: absolute;
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 60vw;
-  height: 100%;
-  opacity: 0;
-  z-index: 3;
-  pointer-events: none;
-  will-change: opacity;
-  overflow: hidden;
-}
-
-.door-overlay__mote {
-  position: absolute;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0) 70%);
-  will-change: transform;
-  animation: door-mote-float linear infinite;
-}
-
-/* Staggered mote sizes, positions, and durations */
-.door-overlay__mote:nth-child(1)  { width: 4px; height: 4px; left: 15%; top: 10%; animation-duration: 7s; animation-delay: 0s; }
-.door-overlay__mote:nth-child(2)  { width: 3px; height: 3px; left: 68%; top: 25%; animation-duration: 9s; animation-delay: 0.8s; }
-.door-overlay__mote:nth-child(3)  { width: 5px; height: 5px; left: 35%; top: 55%; animation-duration: 6s; animation-delay: 0.3s; }
-.door-overlay__mote:nth-child(4)  { width: 2px; height: 2px; left: 80%; top: 40%; animation-duration: 11s; animation-delay: 1.5s; }
-.door-overlay__mote:nth-child(5)  { width: 3px; height: 3px; left: 50%; top: 70%; animation-duration: 8s; animation-delay: 0.5s; }
-.door-overlay__mote:nth-child(6)  { width: 4px; height: 4px; left: 25%; top: 85%; animation-duration: 10s; animation-delay: 2s; }
-.door-overlay__mote:nth-child(7)  { width: 2px; height: 2px; left: 72%; top: 15%; animation-duration: 7.5s; animation-delay: 1s; }
-.door-overlay__mote:nth-child(8)  { width: 3px; height: 3px; left: 42%; top: 35%; animation-duration: 9.5s; animation-delay: 0.2s; }
-.door-overlay__mote:nth-child(9)  { width: 5px; height: 5px; left: 60%; top: 60%; animation-duration: 6.5s; animation-delay: 1.8s; }
-.door-overlay__mote:nth-child(10) { width: 2px; height: 2px; left: 10%; top: 48%; animation-duration: 12s; animation-delay: 0.7s; }
-.door-overlay__mote:nth-child(11) { width: 3px; height: 3px; left: 88%; top: 75%; animation-duration: 8.5s; animation-delay: 1.3s; }
-.door-overlay__mote:nth-child(12) { width: 4px; height: 4px; left: 30%; top: 20%; animation-duration: 7s; animation-delay: 2.2s; }
-
-@keyframes door-mote-float {
-  0% {
-    transform: translate(0, 0) scale(0.5);
-    opacity: 0;
-  }
-  10% {
-    opacity: 0.8;
-  }
-  50% {
-    transform: translate(20px, -30px) scale(1);
-    opacity: 0.6;
-  }
-  90% {
-    opacity: 0.3;
-  }
-  100% {
-    transform: translate(-15px, -60px) scale(0.3);
-    opacity: 0;
-  }
-}
-
-/* ── Lens Flare — subtle center bloom ── */
-.door-overlay__flare {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 0;
-  height: 0;
-  border-radius: 50%;
-  background: radial-gradient(
-    circle,
-    rgba(240, 248, 255, 0.6) 0%,
-    rgba(220, 235, 255, 0.3) 30%,
-    rgba(200, 220, 250, 0.1) 60%,
-    transparent 80%
-  );
-  opacity: 0;
-  z-index: 2;
-  pointer-events: none;
-  will-change: width, height, opacity;
-  filter: blur(8px);
-}
-
 /* Inner door edge glow — cool white/blue */
 .door-overlay__edge-glow {
   position: absolute;
@@ -421,102 +245,96 @@ html.door-scroll-active {
 /* ── Brand (centered on closed doors) ── */
 .door-overlay__brand {
   position: absolute;
-  top: 50%;
+  top: 68%;
   left: 50%;
   transform: translate(-50%, -50%);
-  text-align: center;
-  z-index: 10;
+  z-index: 200;
   pointer-events: none;
   will-change: opacity, transform;
 }
 
-.door-overlay__brand-name {
-  font-family: 'Hanken Grotesk', sans-serif;
-  font-size: 30px;
-  font-weight: 700;
-  letter-spacing: 12px;
-  text-transform: uppercase;
-  color: rgba(200, 170, 120, 0.9);
-  text-shadow:
-    0 1px 4px rgba(0, 0, 0, 0.6),
-    0 0 30px rgba(200, 170, 120, 0.15);
-  margin-bottom: 10px;
+.door-overlay__brand-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
 }
 
-.door-overlay__brand-tagline {
+.door-overlay__brand-inner::before {
+  content: '';
+  position: absolute;
+  inset: -40px;
+  background: radial-gradient(circle, rgba(232, 198, 106, 0.15) 0%, transparent 70%);
+  border-radius: 50%;
+  filter: blur(20px);
+  z-index: -1;
+  animation: door-brand-glow 4s ease-in-out infinite alternate;
+}
+
+@keyframes door-brand-glow {
+  from { opacity: 0.6; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1.1); }
+}
+
+.door-overlay__svg-logo {
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+  margin-bottom: 16px;
+  animation: door-brand-float 6s ease-in-out infinite alternate;
+}
+
+@keyframes door-brand-float {
+  from { transform: translateY(-4px); }
+  to { transform: translateY(4px); }
+}
+
+.door-overlay__tagline {
   font-family: 'Inter', sans-serif;
-  font-size: 11px;
-  letter-spacing: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 7px;
   text-transform: uppercase;
-  color: rgba(200, 170, 120, 0.45);
+  color: rgba(232, 198, 106, 0.9);
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8);
+  margin-top: 8px;
 }
 
 /* Scroll hint */
 .door-overlay__scroll-hint {
   position: absolute;
-  bottom: 8%;
+  bottom: 6%;
   left: 50%;
   transform: translateX(-50%);
   text-align: center;
-  z-index: 10;
+  z-index: 200;
   pointer-events: none;
   will-change: opacity;
 }
 
+.door-overlay__scroll-pulse {
+  font-family: 'Inter', sans-serif;
+  font-size: 24px;
+  color: rgba(232, 198, 106, 0.8);
+  margin-bottom: 8px;
+  animation: door-scroll-pulse-anim 2s ease-in-out infinite;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+}
+
 .door-overlay__scroll-text {
   font-family: 'Inter', sans-serif;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 500;
-  letter-spacing: 3px;
+  letter-spacing: 8px;
   text-transform: uppercase;
-  color: rgba(200, 170, 120, 0.5);
-  margin-bottom: 12px;
+  color: rgba(232, 198, 106, 0.6);
   display: block;
 }
 
-.door-overlay__scroll-arrow {
-  display: block;
-  margin: 0 auto;
-  width: 20px;
-  height: 30px;
-  border: 2px solid rgba(200, 170, 120, 0.35);
-  border-radius: 10px;
-  position: relative;
-}
-
-.door-overlay__scroll-arrow::after {
-  content: '';
-  position: absolute;
-  top: 6px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 3px;
-  height: 8px;
-  background: rgba(200, 170, 120, 0.5);
-  border-radius: 2px;
-  animation: door-scroll-bounce 1.8s cubic-bezier(0.65, 0, 0.35, 1) infinite;
-}
-
-@keyframes door-scroll-bounce {
-  0%, 100% { top: 6px; opacity: 1; }
-  50%      { top: 16px; opacity: 0.3; }
-}
-
-/* ── Floor Reflection ── */
-.door-overlay__floor {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  height: 18%;
-  background: linear-gradient(
-    to bottom,
-    rgba(0, 0, 0, 0) 0%,
-    rgba(40, 25, 10, 0.1) 40%,
-    rgba(30, 16, 5, 0.2) 100%
-  );
-  z-index: 2;
-  pointer-events: none;
+@keyframes door-scroll-pulse-anim {
+  0%, 100% { transform: translateY(0); opacity: 0.8; }
+  50%      { transform: translateY(8px); opacity: 0.3; }
 }
 
 /* ── Brand entrance animation (on load) ── */
@@ -549,60 +367,36 @@ html.door-scroll-active {
 /* ── Responsive ── */
 @media (max-width: 768px) {
   .door-overlay__scene { perspective: 1500px; }
-
-  .door-overlay__handle {
-    width: 12px;
-    height: 100px;
+  .door-overlay__handle-wrap {
+    height: 18vh;
+    min-height: 140px;
   }
-  .door-overlay__handle::before,
-  .door-overlay__handle::after {
-    width: 18px; height: 18px;
+  .door-overlay__svg-logo {
+    max-width: 320px;
   }
-  .door-overlay__handle::before { top: -9px; }
-  .door-overlay__handle::after { bottom: -9px; }
-  .door-overlay__backplate {
-    width: 24px; height: 130px; left: -6px;
-  }
-
-  .door-overlay__brand-name {
-    font-size: 22px;
-    letter-spacing: 8px;
-  }
-  .door-overlay__brand-tagline {
-    font-size: 9px;
-    letter-spacing: 4px;
+  .door-overlay__tagline {
+    font-size: 10px;
+    letter-spacing: 5px;
   }
 }
 
 @media (max-width: 480px) {
   .door-overlay__scene { perspective: 1000px; }
-
-  .door-overlay__handle {
-    width: 10px;
-    height: 80px;
+  .door-overlay__handle-wrap {
+    height: 15vh;
+    min-height: 100px;
   }
-  .door-overlay__handle::before,
-  .door-overlay__handle::after {
-    width: 15px; height: 15px;
+  .door-overlay__svg-logo {
+    max-width: 240px;
   }
-  .door-overlay__handle::before { top: -7px; }
-  .door-overlay__handle::after { bottom: -7px; }
-  .door-overlay__backplate {
-    width: 20px; height: 110px; left: -5px;
-  }
-
-  .door-overlay__brand-name {
-    font-size: 16px;
-    letter-spacing: 5px;
-  }
-  .door-overlay__brand-tagline {
+  .door-overlay__tagline {
     font-size: 8px;
     letter-spacing: 3px;
   }
 
   .door-overlay__scroll-text {
-    font-size: 9px;
-    letter-spacing: 2px;
+    font-size: 10px;
+    letter-spacing: 4px;
   }
 }
 
