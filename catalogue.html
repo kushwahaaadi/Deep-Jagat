@@ -116,16 +116,6 @@
             <!-- Filled dynamically in JS -->
           </div>
         </div>
-        <!-- Price Range Filter -->
-        <div class="filter-group">
-          <div class="filter-group__title">Price Range</div>
-          <div class="filter-options" id="filter-prices">
-            <label class="filter-option"><input type="checkbox" name="price" value="under-500" /> Under ₹500</label>
-            <label class="filter-option"><input type="checkbox" name="price" value="500-1000" /> ₹500 - ₹1,000</label>
-            <label class="filter-option"><input type="checkbox" name="price" value="1000-2000" /> ₹1,000 - ₹2,000</label>
-            <label class="filter-option"><input type="checkbox" name="price" value="above-2000" /> Above ₹2,000</label>
-          </div>
-        </div>
       </aside>
 
       <!-- PRODUCT CONTENT AREA -->
@@ -258,7 +248,6 @@
   let selectedMaterials = [];
   let selectedFinishes = [];
   let selectedSizes = [];
-  let selectedPrices = [];
 
   /* ------- FETCH DATA ------- */
   fetch('products.json')
@@ -266,25 +255,6 @@
     .then(data => {
       allProducts = data.products || [];
       
-      // Assign deterministic mock prices to products for filtering
-      allProducts.forEach((p, idx) => {
-        let price = 250;
-        if (p.category.includes('Door Kit')) {
-          price = 1200 + (idx % 8) * 200;
-        } else if (p.category.includes('Aldrops')) {
-          price = 450 + (idx % 6) * 100;
-        } else if (p.category.includes('Pull Handles')) {
-          price = 600 + (idx % 5) * 150;
-        } else if (p.category.includes('Cabinet Handles')) {
-          price = 150 + (idx % 4) * 50;
-        } else if (p.category.includes('Hooks')) {
-          price = 80 + (idx % 5) * 30;
-        } else {
-          price = 300 + (idx % 10) * 50;
-        }
-        p.price = price;
-      });
-
       categories = [...new Set(allProducts.map(p => p.category))];
       skeleton.style.display = 'none';
       buildFilters();
@@ -365,7 +335,6 @@
     selectedMaterials = Array.from(document.querySelectorAll('input[name="material"]:checked')).map(cb => cb.value);
     selectedFinishes = Array.from(document.querySelectorAll('input[name="finish"]:checked')).map(cb => cb.value);
     selectedSizes = Array.from(document.querySelectorAll('input[name="size"]:checked')).map(cb => cb.value);
-    selectedPrices = Array.from(document.querySelectorAll('input[name="price"]:checked')).map(cb => cb.value);
   }
 
   /* ------- RENDER PRODUCTS ------- */
@@ -400,18 +369,6 @@
     if (selectedSizes.length > 0) {
       filtered = filtered.filter(p => {
         return p.sizes && p.sizes.some(s => selectedSizes.includes(s));
-      });
-    }
-    // Filter by price range
-    if (selectedPrices.length > 0) {
-      filtered = filtered.filter(p => {
-        return selectedPrices.some(pr => {
-          if (pr === 'under-500') return p.price < 500;
-          if (pr === '500-1000') return p.price >= 500 && p.price <= 1000;
-          if (pr === '1000-2000') return p.price >= 1000 && p.price <= 2000;
-          if (pr === 'above-2000') return p.price > 2000;
-          return false;
-        });
       });
     }
 
@@ -463,7 +420,6 @@
           <div class="dyn-card__body">
             <span class="dyn-card__code">${p.product_code}</span>
             <h3 class="dyn-card__name">${p.product_name}</h3>
-            <div style="font-weight: 700; color: var(--color-primary); margin-bottom: 8px; font-size: 15px;">₹${p.price.toLocaleString('en-IN')}</div>
             <div class="dyn-card__finishes">
               ${showFinishes.map(f => `<span class="dyn-card__finish-pill">${f}</span>`).join('')}
               ${moreCount > 0 ? `<span class="dyn-card__finish-pill dyn-card__finish-pill--more">+${moreCount}</span>` : ''}
@@ -529,7 +485,6 @@
     let detailsHTML = `
       <span class="modal-details__code">${p.product_code}</span>
       <h2 class="modal-details__name">${p.product_name}</h2>
-      <div style="font-size: 20px; font-weight: 700; color: var(--color-primary); margin-top: -4px;">₹${p.price.toLocaleString('en-IN')}</div>
       <span class="modal-details__category">
         <span class="material-symbols-outlined" style="font-size:14px;">category</span>
         ${p.category}
