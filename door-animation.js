@@ -119,7 +119,7 @@
     function onWheel(e) {
       if (completed) return;
       e.preventDefault();
-      targetProgress += e.deltaY / 1000;
+      targetProgress += e.deltaY / 250;
       targetProgress = clamp(targetProgress, 0, 1);
     }
     
@@ -133,7 +133,7 @@
       var touchY = e.touches[0].clientY;
       var delta = touchStartY - touchY;
       touchStartY = touchY;
-      targetProgress += delta / 350; // Increased touch sensitivity for mobile
+      targetProgress += delta / 150; // Increased touch sensitivity for mobile
       targetProgress = clamp(targetProgress, 0, 1);
     }
 
