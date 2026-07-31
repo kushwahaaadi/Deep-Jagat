@@ -15,6 +15,10 @@
     rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="door-animation.css" />
+  <!-- PWA Manifest & Meta -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#002869">
+  <link rel="apple-touch-icon" href="images/logo.png">
 </head>
 
 <body>
@@ -460,6 +464,76 @@
         </div>
       </div>
     </section>
+
+    <!-- =============================================
+     FAQ SECTION
+     ============================================= -->
+    <section class="section-py" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-header__eyebrow">Common Questions</p>
+          <h2 class="section-header__title">Frequently Asked Questions</h2>
+          <p class="section-header__sub">Everything you need to know about bulk orders, materials, and becoming a dealer.</p>
+        </div>
+        <div class="faq-section reveal--scale">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              What is the Minimum Order Quantity (MOQ) for bulk orders?
+              <span class="material-symbols-outlined">expand_more</span>
+            </button>
+            <div class="faq-answer">
+              <p>For standard catalogue items, our MOQ typically starts at 50 pieces per SKU. For custom hardware designs or specialized finishes, the MOQ is evaluated on a case-by-case basis. Please contact our sales team on WhatsApp for precise details.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Do you offer custom manufacturing or OEM services?
+              <span class="material-symbols-outlined">expand_more</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. Deep Jagat is a full-scale manufacturer. We provide extensive OEM services for large-scale builders and international hardware brands, allowing you to customize designs, dimensions, and finishes.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              How do I become an authorized dealer in my city?
+              <span class="material-symbols-outlined">expand_more</span>
+            </button>
+            <div class="faq-answer">
+              <p>We are actively expanding our dealer network across India. Simply fill out the "Become a Dealer" form below, and our distribution manager will contact you within 24 hours to discuss margins, territories, and onboarding.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              What materials do you use for your premium locks?
+              <span class="material-symbols-outlined">expand_more</span>
+            </button>
+            <div class="faq-answer">
+              <p>Our premium series products are forged using high-grade 304 Stainless Steel, solid Brass, and structural Aluminium. We use industrial-grade anti-corrosive finishes like PVD, Satin CP, and Antique Brass to ensure longevity.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      (function() {
+        const questions = document.querySelectorAll('.faq-question');
+        questions.forEach(q => {
+          q.addEventListener('click', () => {
+            const isExpanded = q.getAttribute('aria-expanded') === 'true';
+            // Close all
+            questions.forEach(btn => btn.setAttribute('aria-expanded', 'false'));
+            // Open clicked if it was closed
+            if (!isExpanded) {
+              q.setAttribute('aria-expanded', 'true');
+            }
+          });
+        });
+      })();
+    </script>
+
+    <hr class="divider" />
 
     <!-- =============================================
      DEALER INQUIRY FORM SECTION
@@ -934,7 +1008,21 @@
 
   </script>
 
+    // =============================================
+    // SERVICE WORKER REGISTRATION (PWA)
+    // =============================================
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js').then(registration => {
+          console.log('SW registered: ', registration);
+        }).catch(registrationError => {
+          console.log('SW registration failed: ', registrationError);
+        });
+      });
+    }
 </body>
 
 
 </html>
+
+

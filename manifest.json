@@ -1,0 +1,21 @@
+{
+  "name": "Deep Jagat Locks & Accessories",
+  "short_name": "Deep Jagat",
+  "description": "Premium Door Locks & Architectural Hardware Catalogue",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#f9f9ff",
+  "theme_color": "#002869",
+  "icons": [
+    {
+      "src": "images/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
